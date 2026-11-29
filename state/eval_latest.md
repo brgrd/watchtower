@@ -1,15 +1,15 @@
-# Watchtower Pipeline Eval — 2026-11-28T10:11:27Z
+# Watchtower Pipeline Eval — 2026-11-29T00:27:01Z
 
 ## Pipeline Yield
 
 | Stage | Count |
 |-------|------:|
-| Items polled (raw) | 34 |
-| After dedup + CVE merge | 33 |
-| Sent to Groq | 33 |
+| Items polled (raw) | 51 |
+| After dedup + CVE merge | 51 |
+| Sent to Groq | 51 |
 | Groq findings returned | 0 |
 | Final cards rendered | 15 |
-| **Pipeline yield** | **15/34 (44.1%)** |
+| **Pipeline yield** | **15/51 (29.4%)** |
 
 ## Groq
 - **Model**: `unknown`
@@ -23,7 +23,7 @@
 
 | Metric | Value |
 |--------|-------|
-| Risk score mean / p90 | 44 / 40 |
+| Risk score mean / p90 | 72.7 / 70 |
 | Tactic coverage | 0% |
 | CVE coverage | 0% |
 | Patch status | unknown: 15 |
@@ -42,7 +42,7 @@
 
 | Source | Hits | Rate |
 |--------|-----:|-----:|
-| EPSS | 1 | 7% |
+| EPSS | 2 | 13% |
 | NVD (CVE) | 0 | 0% |
 | CISA KEV | 0 | 0% |
 
@@ -50,11 +50,11 @@
 
 | Feed | Items |
 |------|------:|
-| `nvd` | 30 |
-| `cisa_kev` | 3 |
-| `thehackernews` | 1 |
+| `nvd` | 49 |
+| `bleepingcomputer` | 2 |
 | `krebs` | 0 |
-| `bleepingcomputer` | 0 |
+| `cisa_alerts` | 0 |
+| `thehackernews` | 0 |
 | _(+21 more)_ | … |
 
 **21 feeds returned 0 items this run.**
@@ -63,10 +63,10 @@
 
 | Date | Cards | P1 | Tactic% | CVE% | New | Persistent |
 |------|---------|----|---------|------|-----|------------|
-| 2026-11-21 | 4 | ? | 0% | 0% | 1 | 1 |
 | 2026-11-22 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-11-23 | 3 | ? | 0% | 0% | 3 | 0 |
 | 2026-11-25 | 15 | ? | 0% | 0% | 14 | 0 |
 | 2026-11-25 | 4 | ? | 0% | 0% | 4 | 0 |
 | 2026-11-26 | 3 | ? | 0% | 0% | 3 | 0 |
 | 2026-11-28 | 2 | ? | 0% | 0% | 1 | 0 |
+| 2026-11-28 | 15 | ? | 0% | 0% | 15 | 0 |
