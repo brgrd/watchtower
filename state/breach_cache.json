@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T00:27:06.667483+00:00",
+  "fetched_at": "2026-11-29T23:58:40.351089+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -4599,6 +4599,24 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#DCHealth",
       "summary": "In March 2023, DC Health Link discovered a data breach that was later publicly posted to a popular data breach forum. The impacted data included 48k unique email addresses alongside names, genders, dates of birth, home addresses, phone numbers and social security numbers.and \"IntelBroker\".",
       "action": "close"
+    },
+    {
+      "id": "hibp:decathlon-2026-11-22",
+      "name": "Decathlon",
+      "title": "Decathlon",
+      "date": "2026-11-22",
+      "added": "2026-11-29",
+      "affected_count": 137535,
+      "data_classes": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Purchases"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon",
+      "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers. The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside names, phone numbers, physical addresses, order information and delivery details dating back to 2021. Decathlon confirmed the incident and stated that no passwor",
+      "action": "monitor"
     },
     {
       "id": "hibp:deezer-2019-04-22",

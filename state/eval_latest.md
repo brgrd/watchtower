@@ -1,15 +1,15 @@
-# Watchtower Pipeline Eval — 2026-11-29T00:27:01Z
+# Watchtower Pipeline Eval — 2026-11-29T23:58:32Z
 
 ## Pipeline Yield
 
 | Stage | Count |
 |-------|------:|
-| Items polled (raw) | 51 |
-| After dedup + CVE merge | 51 |
-| Sent to Groq | 51 |
+| Items polled (raw) | 148 |
+| After dedup + CVE merge | 147 |
+| Sent to Groq | 120 |
 | Groq findings returned | 0 |
 | Final cards rendered | 15 |
-| **Pipeline yield** | **15/51 (29.4%)** |
+| **Pipeline yield** | **15/148 (10.1%)** |
 
 ## Groq
 - **Model**: `unknown`
@@ -42,7 +42,7 @@
 
 | Source | Hits | Rate |
 |--------|-----:|-----:|
-| EPSS | 2 | 13% |
+| EPSS | 15 | 100% |
 | NVD (CVE) | 0 | 0% |
 | CISA KEV | 0 | 0% |
 
@@ -50,11 +50,11 @@
 
 | Feed | Items |
 |------|------:|
-| `nvd` | 49 |
+| `nvd` | 143 |
 | `bleepingcomputer` | 2 |
-| `krebs` | 0 |
-| `cisa_alerts` | 0 |
-| `thehackernews` | 0 |
+| `securityweek` | 1 |
+| `cyberscoop` | 1 |
+| `ms_security_blog` | 1 |
 | _(+21 more)_ | … |
 
 **21 feeds returned 0 items this run.**
@@ -63,10 +63,10 @@
 
 | Date | Cards | P1 | Tactic% | CVE% | New | Persistent |
 |------|---------|----|---------|------|-----|------------|
-| 2026-11-22 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-11-23 | 3 | ? | 0% | 0% | 3 | 0 |
 | 2026-11-25 | 15 | ? | 0% | 0% | 14 | 0 |
 | 2026-11-25 | 4 | ? | 0% | 0% | 4 | 0 |
 | 2026-11-26 | 3 | ? | 0% | 0% | 3 | 0 |
 | 2026-11-28 | 2 | ? | 0% | 0% | 1 | 0 |
 | 2026-11-28 | 15 | ? | 0% | 0% | 15 | 0 |
+| 2026-11-29 | 15 | ? | 0% | 0% | 15 | 0 |
