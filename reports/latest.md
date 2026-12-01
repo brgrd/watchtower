@@ -1,81 +1,31 @@
 ---
-generated_at: 2026-11-29T23:58:39.474297+00:00
+generated_at: 2026-12-01T10:41:46.000659+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CVE-2026-138205 (risk: 90)
+## CISA Adds Two Known Exploited Vulnerabilities to Catalog (risk: 70)
 1 related updates.
 
-- [CVE-2026-138205](https://nvd.nist.gov/vuln/detail/CVE-2026-138205)
+- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
-## CVE-2026-138209 (risk: 90)
+## Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution (risk: 70)
 1 related updates.
 
-- [CVE-2026-138209](https://nvd.nist.gov/vuln/detail/CVE-2026-138209)
+- [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
 
-## CVE-2026-138088 (risk: 70)
+## Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic (risk: 70)
 1 related updates.
 
-- [CVE-2026-138088](https://nvd.nist.gov/vuln/detail/CVE-2026-138088)
+- [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
 
-## CVE-2026-138089 (risk: 70)
+## CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools (risk: 40)
 1 related updates.
 
-- [CVE-2026-138089](https://nvd.nist.gov/vuln/detail/CVE-2026-138089)
+- [CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools](https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/)
 
-## CVE-2026-138090 (risk: 70)
+## GCP-2026-078 (risk: 40)
 1 related updates.
 
-- [CVE-2026-138090](https://nvd.nist.gov/vuln/detail/CVE-2026-138090)
-
-## CVE-2026-138091 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138091](https://nvd.nist.gov/vuln/detail/CVE-2026-138091)
-
-## CVE-2026-138098 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138098](https://nvd.nist.gov/vuln/detail/CVE-2026-138098)
-
-## CVE-2026-138099 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138099](https://nvd.nist.gov/vuln/detail/CVE-2026-138099)
-
-## CVE-2026-138100 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138100](https://nvd.nist.gov/vuln/detail/CVE-2026-138100)
-
-## CVE-2026-138101 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138101](https://nvd.nist.gov/vuln/detail/CVE-2026-138101)
-
-## CVE-2026-138102 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138102](https://nvd.nist.gov/vuln/detail/CVE-2026-138102)
-
-## CVE-2026-138103 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138103](https://nvd.nist.gov/vuln/detail/CVE-2026-138103)
-
-## CVE-2026-138104 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138104](https://nvd.nist.gov/vuln/detail/CVE-2026-138104)
-
-## CVE-2026-138105 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138105](https://nvd.nist.gov/vuln/detail/CVE-2026-138105)
-
-## CVE-2026-138106 (risk: 70)
-1 related updates.
-
-- [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106)
+- [GCP-2026-078](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078)
