@@ -1,31 +1,56 @@
 ---
-generated_at: 2026-12-01T10:41:46.000659+00:00
+generated_at: 2026-12-03T11:18:31.679456+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CISA Adds Two Known Exploited Vulnerabilities to Catalog (risk: 70)
+## Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication (risk: 70)
 1 related updates.
 
-- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+- [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
 
-## Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution (risk: 70)
+## HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access (risk: 70)
 1 related updates.
 
-- [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
+- [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
 
-## Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic (risk: 70)
+## OFFIS DCMTK (DICOM Toolkit) (risk: 70)
 1 related updates.
 
-- [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
+- [OFFIS DCMTK (DICOM Toolkit)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
 
-## CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools (risk: 40)
+## Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution (risk: 70)
 1 related updates.
 
-- [CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools](https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/)
+- [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
 
-## GCP-2026-078 (risk: 40)
+## New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation (risk: 40)
 1 related updates.
 
-- [GCP-2026-078](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078)
+- [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+
+## Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot (risk: 40)
+1 related updates.
+
+- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+
+## CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS (risk: 40)
+1 related updates.
+
+- [CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS](https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/)
+
+## CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (risk: 40)
+1 related updates.
+
+- [CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/)
+
+## CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw (risk: 40)
+1 related updates.
+
+- [CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw](https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/)
+
+## Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-20 (risk: 40)
+1 related updates.
+
+- [Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE](https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/)

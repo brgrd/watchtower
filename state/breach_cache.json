@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T10:41:46.570573+00:00",
+  "fetched_at": "2026-12-03T11:18:40.624181+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -1372,6 +1372,21 @@
       "action": "rotate"
     },
     {
+      "id": "hibp:arte-2026-11-11",
+      "name": "ARTE",
+      "title": "ARTE",
+      "date": "2026-11-11",
+      "added": "2026-12-02",
+      "affected_count": 576724,
+      "data_classes": [
+        "Email addresses",
+        "Names"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#ARTE",
+      "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum. The data included 577k unique email addresses, with approximately 20% of the addresses appearing alongside the owner's name. ARTE confirmed the attack and advised it affected users of services including ARTE VOD, Médiathèque Numérique and the Educ'ARTE education plat",
+      "action": "monitor"
+    },
+    {
       "id": "hibp:artistsnclients-2025-08-31",
       "name": "ArtistsNClients",
       "title": "Artists&Clients",
@@ -2692,6 +2707,24 @@
       ],
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2025",
       "summary": "In October 2025, a reincarnation of the hacking forum BreachForums, which had previously been shut down multiple times, was taken offline by a coalition of law enforcement agencies. In the months leading up to the takedown, the site itself suffered a data breach that exposed a total of 672k unique email addresses across all tables, including within forum posts and private messages. The users table",
+      "action": "rotate"
+    },
+    {
+      "id": "hibp:breachforums2026-2026-12-01",
+      "name": "BreachForums2026",
+      "title": "BreachForums (2026)",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "affected_count": 711462,
+      "data_classes": [
+        "Email addresses",
+        "Forum posts",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
+      "summary": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly. The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes.",
       "action": "rotate"
     },
     {
