@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T11:18:40.624181+00:00",
+  "fetched_at": "2026-12-04T23:49:20.906294+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -9737,6 +9737,28 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#Lifeboat",
       "summary": "In January 2016, the Minecraft community known as Lifeboat was hacked and more than 7 million accounts leaked. Lifeboat knew of the incident for three months before the breach was made public but elected not to advise customers. The leaked data included usernames, email addresses and passwords stored as straight MD5 hashes.",
       "action": "rotate"
+    },
+    {
+      "id": "hibp:lifestance-2026-12-01",
+      "name": "LifeStance",
+      "title": "LifeStance",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "affected_count": 1683676,
+      "data_classes": [
+        "Appointments",
+        "Customer feedback",
+        "Email addresses",
+        "Health insurance information",
+        "Names",
+        "Personal health data",
+        "Phone numbers",
+        "Support tickets",
+        "Survey results"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#LifeStance",
+      "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health. The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company had not paid a ransom and directing recipients to a website where the data had been published. The data contained 1.7M unique email addresses belonging to patients ",
+      "action": "monitor"
     },
     {
       "id": "hibp:lightshope-2018-06-25",

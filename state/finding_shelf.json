@@ -191,200 +191,17 @@
     "run_count": 3,
     "title": "CVE-2026-5747 - Out-of-bounds Write in Firecracker virtio-pci Transport"
   },
-  "cve:CVE-2025-6031": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-6031 - Insecure device pairing in end-of-life Amazon Cloud Cam"
-  },
   "cve:CVE-2026-8838": {
     "first_seen": "2026-06-06",
     "last_seen": "2026-10-14",
     "run_count": 2,
     "title": "CVE-2026-8838 - Remote Code Execution in amazon-redshift-python-driver"
   },
-  "cve:CVE-2026-28318": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-28318 — SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability"
-  },
-  "cve:CVE-2025-9039": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-9039 - Issue with Amazon ECS agent introspection server"
-  },
-  "cve:CVE-2025-8904": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-8904 - Issue with Amazon EMR Secret Agent component"
-  },
-  "fef32024fa08": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "Buffer Over-read when receiving improperly sized ICMPv6 packets"
-  },
-  "cve:CVE-2025-11573": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-11573 - Denial of Service issue in Amazon.IonDotnet"
-  },
   "cve:CVE-2026-6911": {
     "first_seen": "2026-06-06",
     "last_seen": "2026-10-20",
     "run_count": 3,
     "title": "Issue with AWS Ops Wheel (CVE-2026-6911 and CVE-2026-6912"
-  },
-  "cve:CVE-2025-11462": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-11462 AWS ClientVPN macOS Client Local Privilege Escalation"
-  },
-  "cve:CVE-2026-0830": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-0830 - Command Injection in Kiro GitLab Merge Request Helper"
-  },
-  "cve:CVE-2026-7523": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-7523: Alba Board Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11416": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-11416: MoviePilot Path Traversal",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11429": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-11429: Git Service Path Traversal",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-6240": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-6240"
-  },
-  "cve:CVE-2026-6241": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-6241"
-  },
-  "cve:CVE-2026-6239": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-6239"
-  },
-  "cve:CVE-2026-34123": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-34123"
-  },
-  "cve:CVE-2026-6242": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-6242"
-  },
-  "cve:CVE-2025-12656": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2025-12656"
-  },
-  "cve:CVE-2026-10038": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-10038"
-  },
-  "cve:CVE-2026-8893": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-8893"
-  },
-  "cve:CVE-2026-8608": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-8608"
-  },
-  "cve:CVE-2026-6448": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-6448"
-  },
-  "cve:CVE-2026-7047": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-7047"
-  },
-  "cve:CVE-2026-8900": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-8900"
-  },
-  "cve:CVE-2026-8976": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-8976"
-  },
-  "cve:CVE-2026-9290": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-9290"
-  },
-  "cve:CVE-2026-9719": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-9719"
-  },
-  "cve:CVE-2026-10725": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-10725: HTTP/2 Bomb",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11411": {
-    "first_seen": "2026-06-06",
-    "last_seen": "2026-06-06",
-    "run_count": 1,
-    "title": "CVE-2026-11411: iAI Lab PDF AI App Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
   },
   "cve:CVE-2026-11435": {
     "first_seen": "2026-06-07",
@@ -19042,8 +18859,8 @@
   },
   "b6c22155fd44": {
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "run_count": 1,
+    "last_seen": "2026-12-04",
+    "run_count": 2,
     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
   },
   "3a5e63be4abd": {
@@ -19078,8 +18895,8 @@
   },
   "cve:CVE-2026-141517": {
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "run_count": 1,
+    "last_seen": "2026-12-04",
+    "run_count": 2,
     "title": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS"
   },
   "cve:CVE-2026-142134": {
@@ -19099,5 +18916,23 @@
     "last_seen": "2026-12-03",
     "run_count": 1,
     "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE"
+  },
+  "8cff42e2f048": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "run_count": 1,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+  },
+  "4d3ba0b1e804": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "run_count": 1,
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets"
+  },
+  "cve:CVE-2026-144226": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "run_count": 1,
+    "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew"
   }
 }
