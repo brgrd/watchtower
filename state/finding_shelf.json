@@ -203,87 +203,6 @@
     "run_count": 3,
     "title": "Issue with AWS Ops Wheel (CVE-2026-6911 and CVE-2026-6912"
   },
-  "cve:CVE-2026-11435": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11435: Jinher OA RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11434": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11434: FluentCMS RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11413": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11413: JingDong JD Cloud Box RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11448": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11448: GL.iNet GL-MT3000 RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-26422": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-26422: clash-verge-service-ipc RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11451": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11451: GL.iNet GL-MT3000 RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11452": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11452: GL.iNet GL-MT3000 RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11450": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11450: GL.iNet GL-MT3000 Privilege Escalation",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11455": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11455: FoundationAgents MetaGPT Data Disclosure",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
   "cve:CVE-2026-49494": {
     "first_seen": "2026-06-07",
     "last_seen": "2026-06-08",
@@ -301,15 +220,6 @@
     "last_problem_type": "rce",
     "last_affects": "framework",
     "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11459": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "run_count": 1,
-    "title": "CVE-2026-11459: SecureAge CatchPulse Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
   },
   "cve:CVE-2026-11463": {
     "first_seen": "2026-06-08",
@@ -18934,5 +18844,17 @@
     "last_seen": "2026-12-04",
     "run_count": 1,
     "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew"
+  },
+  "cab63be8f8e4": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "run_count": 1,
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
+  },
+  "efccaf70f8c5": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "run_count": 1,
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
   }
 }
