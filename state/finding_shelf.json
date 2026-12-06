@@ -203,105 +203,6 @@
     "run_count": 3,
     "title": "Issue with AWS Ops Wheel (CVE-2026-6911 and CVE-2026-6912"
   },
-  "cve:CVE-2026-49494": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-08",
-    "run_count": 2,
-    "title": "CVE-2026-49494: Comodo Internet Security RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.4
-  },
-  "cve:CVE-2026-11460": {
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-06-08",
-    "run_count": 2,
-    "title": "CVE-2026-11460: Boost Serialization Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11463": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11463: USCiLab Cereal RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11468": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11468: SourceCodester Hospitals Patient Records Management RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11470": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11470: hs-web hsweb-framework RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11472": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11472: SourceCodester Class and Exam Timetabling System RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11500": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11500: Weaviate RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11502": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11502: JeecgBoot RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11393": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11501: SourceCodester Hospitals Patient Records Auth Bypass",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11504": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11504: Tenda CX12L RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11506": {
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-08",
-    "run_count": 1,
-    "title": "CVE-2026-11506: CodeAstro Leave Management System RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-42271": {
     "first_seen": "2026-06-09",
     "last_seen": "2026-06-09",
@@ -18856,5 +18757,95 @@
     "last_seen": "2026-12-05",
     "run_count": 1,
     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+  },
+  "cve:CVE-2023-50387": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall "
+  },
+  "cve:CVE-2026-136111": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-136111"
+  },
+  "cve:CVE-2026-143986": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-143986"
+  },
+  "cve:CVE-2026-143992": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-143992"
+  },
+  "cve:CVE-2026-145826": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-145826"
+  },
+  "cve:CVE-2026-145589": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-145589"
+  },
+  "cve:CVE-2025-71479": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2025-71479"
+  },
+  "cve:CVE-2026-13141": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-13141"
+  },
+  "cve:CVE-2026-145817": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2026-145817"
+  },
+  "cve:CVE-2021-24112": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability"
+  },
+  "cve:CVE-2025-6558": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU"
+  },
+  "cve:CVE-2023-1531": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "Chromium: CVE-2023-1531 Use after free in ANGLE"
+  },
+  "cve:CVE-2024-21626": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds"
+  },
+  "cve:CVE-2024-21907": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json"
+  },
+  "cve:CVE-2026-87612": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "run_count": 1,
+    "title": "Chromium CVE-2026-87612: Type confusion in V8"
   }
 }
