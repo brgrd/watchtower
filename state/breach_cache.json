@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T23:14:01.250936+00:00",
+  "fetched_at": "2026-12-12T10:58:11.588681+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -2728,6 +2728,22 @@
       "action": "rotate"
     },
     {
+      "id": "hibp:breachforumsbreachedst-2026-12-03",
+      "name": "BreachForumsBreachedSt",
+      "title": "BreachForums (breached.st)",
+      "date": "2026-12-03",
+      "added": "2026-12-10",
+      "affected_count": 330428,
+      "data_classes": [
+        "Display names",
+        "Email addresses",
+        "Usernames"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt",
+      "summary": "In December 2026, a data breach of the breached.st incarnation of the BreachForums hacking forum was published to a rival forum. The data contained 330k unique email addresses along with usernames and display names, with account creation dates running through to early December 2026.",
+      "action": "monitor"
+    },
+    {
       "id": "hibp:breachforumsclone-2023-06-17",
       "name": "BreachForumsClone",
       "title": "BreachForums Clone",
@@ -5021,6 +5037,23 @@
       ],
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash",
       "summary": "In August 2022, the food ordering and delivery service DoorDash disclosed a data breach that impacted a portion of their customers. DoorDash attributed the breach to an unnamed \"third-party vendor\" they stated was the victim of a phishing campaign. The incident exposed 367k unique personal email addresses alongside names, post codes and partial card data, namely the brand, expiry data and last fou",
+      "action": "monitor"
+    },
+    {
+      "id": "hibp:doordash2026-2026-10-22",
+      "name": "DoorDash2026",
+      "title": "DoorDash (2026)",
+      "date": "2026-10-22",
+      "added": "2026-12-07",
+      "affected_count": 273905108,
+      "data_classes": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+      "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October. A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of 6.9M consumer rows containing email addresses, names, phone numbers and physical addresses, which they claimed formed part of a \"300M+ row corpus\". A collection of 2",
       "action": "monitor"
     },
     {

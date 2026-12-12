@@ -1,81 +1,81 @@
 ---
-generated_at: 2026-12-06T23:14:00.473847+00:00
+generated_at: 2026-12-12T10:58:11.152332+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers (risk: 70)
+## CISA Adds One Known Exploited Vulnerability to Catalog (risk: 70)
 1 related updates.
 
-- [CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall ](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387)
+- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 
-## CVE-2026-136111 (risk: 70)
+## Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching (risk: 70)
 1 related updates.
 
-- [CVE-2026-136111](https://nvd.nist.gov/vuln/detail/CVE-2026-136111)
+- [Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching)
 
-## CVE-2026-143986 (risk: 70)
+## CISA Adds Four Known Exploited Vulnerabilities to Catalog (risk: 70)
 1 related updates.
 
-- [CVE-2026-143986](https://nvd.nist.gov/vuln/detail/CVE-2026-143986)
+- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 
-## CVE-2026-143992 (risk: 70)
+## CISA Adds One Known Exploited Vulnerability to Catalog (risk: 70)
 1 related updates.
 
-- [CVE-2026-143992](https://nvd.nist.gov/vuln/detail/CVE-2026-143992)
+- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 
-## CVE-2026-145826 (risk: 70)
+## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation (risk: 70)
 1 related updates.
 
-- [CVE-2026-145826](https://nvd.nist.gov/vuln/detail/CVE-2026-145826)
+- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 
-## CVE-2026-145589 (risk: 60)
+## F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability (risk: 70)
 1 related updates.
 
-- [CVE-2026-145589](https://nvd.nist.gov/vuln/detail/CVE-2026-145589)
+- [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
 
-## CVE-2025-71479 (risk: 60)
+## Sunhillo Sureline (risk: 70)
 1 related updates.
 
-- [CVE-2025-71479](https://nvd.nist.gov/vuln/detail/CVE-2025-71479)
+- [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
 
-## CVE-2026-13141 (risk: 60)
+## Systerel S2OPC (risk: 70)
 1 related updates.
 
-- [CVE-2026-13141](https://nvd.nist.gov/vuln/detail/CVE-2026-13141)
+- [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
 
-## CVE-2026-145817 (risk: 60)
+## CyberPower Systems PowerPanel Business Edition (PPBE) (risk: 70)
 1 related updates.
 
-- [CVE-2026-145817](https://nvd.nist.gov/vuln/detail/CVE-2026-145817)
+- [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
 
-## CVE-2021-24112 .NET Core Remote Code Execution Vulnerability (risk: 40)
+## CISA Adds Six Known Exploited Vulnerabilities to Catalog (risk: 70)
 1 related updates.
 
-- [CVE-2021-24112 .NET Core Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112)
+- [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 
-## Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU (risk: 40)
+## CISA Malcolm (risk: 70)
 1 related updates.
 
-- [Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558)
+- [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
 
-## Chromium: CVE-2023-1531 Use after free in ANGLE (risk: 40)
+## TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution (risk: 70)
 1 related updates.
 
-- [Chromium: CVE-2023-1531 Use after free in ANGLE](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531)
+- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
 
-## CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds (risk: 40)
+## CEFALY Connected (risk: 70)
 1 related updates.
 
-- [CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626)
+- [CEFALY Connected](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
 
-## CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json (risk: 40)
+## 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian (risk: 60)
 1 related updates.
 
-- [CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907)
+- [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
 
-## Chromium CVE-2026-87612: Type confusion in V8 (risk: 40)
+## CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package (risk: 60)
 1 related updates.
 
-- [Chromium CVE-2026-87612: Type confusion in V8](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612)
+- [CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package](https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/)

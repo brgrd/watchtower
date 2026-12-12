@@ -203,32 +203,11 @@
     "run_count": 3,
     "title": "Issue with AWS Ops Wheel (CVE-2026-6911 and CVE-2026-6912"
   },
-  "cve:CVE-2026-42271": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-09",
-    "run_count": 1,
-    "title": "CVE-2026-50751: Check Point Security Gateway IKEv1 Auth Bypass",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
   "617f24eefc39": {
     "first_seen": "2026-06-09",
     "last_seen": "2026-08-26",
     "run_count": 6,
     "title": "GCP-2026-030"
-  },
-  "3141ccd5023f": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-09",
-    "run_count": 1,
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
-  },
-  "76ec463e6739": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-09",
-    "run_count": 1,
-    "title": "WinRAR Flaw Exploited by Russia-Aligned Groups to Deploy Stealers in Ukraine"
   },
   "9a676861f992": {
     "first_seen": "2026-06-09",
@@ -236,53 +215,11 @@
     "run_count": 2,
     "title": "GCP-2026-015"
   },
-  "0e6ebfbfa243": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-09",
-    "run_count": 1,
-    "title": "Veeam Backup & Replication RCE Flaw Lets Domain Users Run Remote Code"
-  },
   "73edcd4547e1": {
     "first_seen": "2026-06-09",
     "last_seen": "2026-09-08",
     "run_count": 6,
     "title": "GCP-2026-036"
-  },
-  "cve:CVE-2026-11645": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-10",
-    "run_count": 2,
-    "title": "CVE-2026-11645: Chrome V8 Zero-Day",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-7473": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-10",
-    "run_count": 2,
-    "title": "CVE-2026-7473: Arista EOS Incomplete Comparison",
-    "last_problem_type": "rce",
-    "last_affects": "network",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-40404": {
-    "first_seen": "2026-06-09",
-    "last_seen": "2026-06-09",
-    "run_count": 1,
-    "title": "CVE-2026-40404: Windows UDFS Elevation of Privilege",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.4
-  },
-  "cve:CVE-2026-5027": {
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-06-10",
-    "run_count": 1,
-    "title": "CVE-2026-5027: Unpatched Langflow Flaw",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.95
   },
   "cve:CVE-2026-10740": {
     "first_seen": "2026-06-10",
@@ -293,213 +230,6 @@
     "last_affects": "framework",
     "last_classification_confidence": 0.9
   },
-  "cve:CVE-2026-49496": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-49496: Ghidra Heap-use-after-free",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-49069": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-49069: Ghidra Cross-site Scripting",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-49495": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-49495: Ghidra Uncontrolled Resource Consumption",
-    "last_problem_type": "dos",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-46521": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-46521: ImageMagick RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-42563": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-42563: Dulwich Git Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-46645": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-46645: SQLAdmin Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11850": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-11850: MIT krb5 Integer Underflow",
-    "last_problem_type": "rce",
-    "last_affects": "foundation",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-53911": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-53911: Cerebrate Primary Key Vulnerability",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-10087": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-10087: GitLab EE RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-10733": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-10733: GitLab CE/EE RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-1500": {
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-06-11",
-    "run_count": 1,
-    "title": "CVE-2026-1500: GitLab CE/EE RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-50005": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-50005: Brickcom Cameras Default Credentials",
-    "last_problem_type": "credential_compromise",
-    "last_affects": "user_data",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-53807": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-53807: OpenClaw Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11535": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-11535: PcSuite APP Unauthorized Access",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12058": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-12058: PcSuite Connection Confirmation Pop-up Vulnerability",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11846": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-11846: iVEC-IEI Virtualization Edge Computer Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-47196": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-47196: Quest Bot RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-47197": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-47197: Quest Bot Privilege Escalation",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-48485": {
-    "first_seen": "2026-06-12",
-    "last_seen": "2026-06-12",
-    "run_count": 1,
-    "title": "CVE-2026-48485: Quest Bot Data Disclosure",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-35273": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-13",
-    "run_count": 1,
-    "title": "CVE-2026-35273: Oracle PeopleSoft RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-12068": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-13",
-    "run_count": 1,
-    "title": "CVE-2026-12068: Avira Password Manager Info Disclosure",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2026-11442": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-13",
-    "run_count": 1,
-    "title": "CVE-2026-11442: Allegra exportReport Directory Traversal",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2026-12174": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-14",
-    "run_count": 2,
-    "title": "CVE-2026-12174: D-Link DCS-935L RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-20253": {
     "first_seen": "2026-06-13",
     "last_seen": "2026-06-18",
@@ -508,96 +238,6 @@
     "last_problem_type": "rce",
     "last_affects": "application",
     "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-1291": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-13",
-    "run_count": 1,
-    "title": "CVE-2026-1291: Meow Gallery Plugin for WordPress Unauthorized Modification",
-    "last_problem_type": "data_tampering",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12176": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-12176: SourceCodester CET Automated Grading System SQL Injection",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "user_data",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-12175": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-12175: CodeAstro Student Attendance Management System SQL Injection",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-6428": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-6428: Koha Community Koha SQL Injection",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-54421": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-54421: OpenStack Ironic RCE",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "service",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-54420": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-54420: LiteSpeed cPanel plugin RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11527": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-11527: Config::IniFiles RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11526": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-11526: GD RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-54412": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-54412: LiamBindle MQTT-C Heap-Based Buffer Overflow",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-54410": {
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-06-14",
-    "run_count": 1,
-    "title": "CVE-2026-54410: nanoMODBUS Buffer Overflow",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
   },
   "cve:CVE-2026-12192": {
     "first_seen": "2026-06-15",
@@ -18070,8 +17710,8 @@
   },
   "d3f85e5c5d8b": {
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
-    "run_count": 1,
+    "last_seen": "2026-12-12",
+    "run_count": 2,
     "title": "WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign"
   },
   "8f5238ba02ca": {
@@ -18847,5 +18487,89 @@
     "last_seen": "2026-12-06",
     "run_count": 1,
     "title": "Chromium CVE-2026-87612: Type confusion in V8"
+  },
+  "85852728c6fb": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+  },
+  "c3c24e12d51b": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching"
+  },
+  "bf60d63910e1": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog"
+  },
+  "7923718ecb3e": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+  },
+  "57078fced127": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+  },
+  "d1ea97b59f6e": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+  },
+  "ffa679971b08": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "Sunhillo Sureline"
+  },
+  "6e5ec7fddaf8": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "Systerel S2OPC"
+  },
+  "557321de6cfd": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)"
+  },
+  "950e85763ee8": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CISA Malcolm"
+  },
+  "77fbd7fe415d": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
+  },
+  "3be012b4e227": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CEFALY Connected"
+  },
+  "5854e93f8c07": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian"
+  },
+  "cve:CVE-2026-146623": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "run_count": 1,
+    "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package"
   }
 }

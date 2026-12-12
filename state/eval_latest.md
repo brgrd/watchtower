@@ -1,21 +1,18 @@
-# Watchtower Pipeline Eval — 2026-12-06T23:13:52Z
+# Watchtower Pipeline Eval — 2026-12-12T10:57:35Z
 
 ## Pipeline Yield
 
 | Stage | Count |
 |-------|------:|
-| Items polled (raw) | 219 |
-| After dedup + CVE merge | 218 |
-| Sent to Groq | 120 |
+| Items polled (raw) | 2543 |
+| After dedup + CVE merge | 2488 |
+| Sent to Groq | 24 |
 | Groq findings returned | 0 |
 | Final cards rendered | 15 |
-| **Pipeline yield** | **15/219 (6.8%)** |
+| **Pipeline yield** | **15/2543 (0.6%)** |
 
 ## Groq
-- **Model**: `unknown`
-- **Payload**: ? chars
-- **Parse**: ✗  |  **Retries**: 0
-- **Rate limit remaining** — requests: ?, tokens: ?
+_Groq not called this run (placeholder mode or no API key)._
 
 ## Card Quality
 
@@ -23,7 +20,7 @@
 
 | Metric | Value |
 |--------|-------|
-| Risk score mean / p90 | 55.3 / 70 |
+| Risk score mean / p90 | 69 / 70 |
 | Tactic coverage | 0% |
 | CVE coverage | 0% |
 | Patch status | unknown: 15 |
@@ -35,14 +32,14 @@
 
 ### Persistence
 
-- New (run=1): **15** | Evolving (2–5): **0** | Persistent (>5): **0** | Resolved: **0**
-- Mean run_count: 1 | Mean shelf_days: 0
+- New (run=1): **14** | Evolving (2–5): **1** | Persistent (>5): **0** | Resolved: **0**
+- Mean run_count: 1.1 | Mean shelf_days: 1.4
 
 ## Enrichment Hit Rates
 
 | Source | Hits | Rate |
 |--------|-----:|-----:|
-| EPSS | 10 | 67% |
+| EPSS | 1 | 7% |
 | NVD (CVE) | 0 | 0% |
 | CISA KEV | 0 | 0% |
 
@@ -50,23 +47,23 @@
 
 | Feed | Items |
 |------|------:|
-| `nvd` | 193 |
-| `msrc_update_guide` | 20 |
-| `bleepingcomputer` | 5 |
-| `cyberscoop` | 1 |
-| `cisa_alerts` | 0 |
+| `msrc_update_guide` | 1563 |
+| `nvd` | 500 |
+| `bsi_germany` | 250 |
+| `thehackernews` | 50 |
+| `gcp_security` | 30 |
 | _(+21 more)_ | … |
 
-**21 feeds returned 0 items this run.**
+**2 feeds returned 0 items this run.**
 
 ## 7-Run Trend
 
 | Date | Cards | P1 | Tactic% | CVE% | New | Persistent |
 |------|---------|----|---------|------|-----|------------|
-| 2026-11-28 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-11-29 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-11-29 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-12-01 | 5 | ? | 0% | 0% | 3 | 0 |
 | 2026-12-03 | 10 | ? | 0% | 0% | 10 | 0 |
 | 2026-12-04 | 5 | ? | 0% | 0% | 3 | 0 |
 | 2026-12-05 | 2 | ? | 0% | 0% | 2 | 0 |
+| 2026-12-06 | 15 | ? | 0% | 0% | 15 | 0 |
