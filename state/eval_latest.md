@@ -1,29 +1,32 @@
-# Watchtower Pipeline Eval — 2026-12-16T01:00:47Z
+# Watchtower Pipeline Eval — 2026-12-16T12:14:13Z
 
 ## Pipeline Yield
 
 | Stage | Count |
 |-------|------:|
-| Items polled (raw) | 1163 |
-| After dedup + CVE merge | 1147 |
-| Sent to Groq | 14 |
+| Items polled (raw) | 797 |
+| After dedup + CVE merge | 793 |
+| Sent to Groq | 3 |
 | Groq findings returned | 0 |
-| Final cards rendered | 14 |
-| **Pipeline yield** | **14/1163 (1.2%)** |
+| Final cards rendered | 3 |
+| **Pipeline yield** | **3/797 (0.4%)** |
 
 ## Groq
-_Groq not called this run (placeholder mode or no API key)._
+- **Model**: `unknown`
+- **Payload**: ? chars
+- **Parse**: ✗  |  **Retries**: 0
+- **Rate limit remaining** — requests: ?, tokens: ?
 
 ## Card Quality
 
-**14 cards** — P1: 0, P2: 0, P3: 14
+**3 cards** — P1: 0, P2: 0, P3: 3
 
 | Metric | Value |
 |--------|-------|
-| Risk score mean / p90 | 56.4 / 75 |
+| Risk score mean / p90 | 71.7 / 70 |
 | Tactic coverage | 0% |
 | CVE coverage | 0% |
-| Patch status | unknown: 14 |
+| Patch status | unknown: 3 |
 
 ### Reasoning Quality
 
@@ -32,14 +35,14 @@ _Groq not called this run (placeholder mode or no API key)._
 
 ### Persistence
 
-- New (run=1): **10** | Evolving (2–5): **4** | Persistent (>5): **0** | Resolved: **0**
-- Mean run_count: 1.5 | Mean shelf_days: 7.2
+- New (run=1): **2** | Evolving (2–5): **1** | Persistent (>5): **0** | Resolved: **0**
+- Mean run_count: 1.3 | Mean shelf_days: 7
 
 ## Enrichment Hit Rates
 
 | Source | Hits | Rate |
 |--------|-----:|-----:|
-| EPSS | 2 | 14% |
+| EPSS | 0 | 0% |
 | NVD (CVE) | 0 | 0% |
 | CISA KEV | 0 | 0% |
 
@@ -48,22 +51,22 @@ _Groq not called this run (placeholder mode or no API key)._
 | Feed | Items |
 |------|------:|
 | `nvd` | 500 |
-| `msrc_update_guide` | 296 |
 | `bsi_germany` | 250 |
-| `thehackernews` | 24 |
-| `cisa_alerts` | 21 |
+| `msrc_update_guide` | 22 |
+| `thehackernews` | 5 |
+| `securityweek` | 5 |
 | _(+21 more)_ | … |
 
-**7 feeds returned 0 items this run.**
+**14 feeds returned 0 items this run.**
 
 ## 7-Run Trend
 
 | Date | Cards | P1 | Tactic% | CVE% | New | Persistent |
 |------|---------|----|---------|------|-----|------------|
-| 2026-11-29 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-12-01 | 5 | ? | 0% | 0% | 3 | 0 |
 | 2026-12-03 | 10 | ? | 0% | 0% | 10 | 0 |
 | 2026-12-04 | 5 | ? | 0% | 0% | 3 | 0 |
 | 2026-12-05 | 2 | ? | 0% | 0% | 2 | 0 |
 | 2026-12-06 | 15 | ? | 0% | 0% | 15 | 0 |
 | 2026-12-12 | 15 | ? | 0% | 0% | 14 | 0 |
+| 2026-12-16 | 14 | ? | 0% | 0% | 10 | 0 |

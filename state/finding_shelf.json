@@ -18118,5 +18118,17 @@
     "last_seen": "2026-12-16",
     "run_count": 1,
     "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows"
+  },
+  "498aa7bc4391": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks"
+  },
+  "437fa30365cd": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
   }
 }
