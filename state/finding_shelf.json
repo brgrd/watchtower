@@ -230,51 +230,6 @@
     "last_affects": "framework",
     "last_classification_confidence": 0.9
   },
-  "cve:CVE-2026-20253": {
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-06-18",
-    "run_count": 3,
-    "title": "CVE-2026-6428: Koha Community Koha SQL Injection",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-12192": {
-    "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
-    "run_count": 1,
-    "title": "CVE-2026-12192: GALAYOU Y4 RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12187": {
-    "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
-    "run_count": 1,
-    "title": "CVE-2026-12187: GL.iNet GL-MT3000 RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12189": {
-    "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
-    "run_count": 1,
-    "title": "CVE-2026-12189: Moovit Bus & Public Transit App RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-44188": {
-    "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
-    "run_count": 1,
-    "title": "CVE-2026-44188: Ansible Lightspeed RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-11931": {
     "first_seen": "2026-06-15",
     "last_seen": "2026-10-09",
@@ -283,474 +238,6 @@
     "last_problem_type": "data_disclosure",
     "last_affects": "application",
     "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-34021": {
-    "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
-    "run_count": 1,
-    "title": "CVE-2026-34021: Wertheim SafeController",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12205": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-12205: Perl DSA Nonce Reuse",
-    "last_problem_type": "crypto_weakness",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-48599": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-48599: elixir-grpc Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-48723": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-48723: browserstack-cypress-cli Deserialization",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-39490": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-39490: JupiterX Core Unauthenticated Broken Access Control",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-50656": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-50656: Microsoft Malware Protect Elevation of Privilege",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-10825": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-10825: WebSocket API Denial of Service",
-    "last_problem_type": "dos",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-10829": {
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-06-16",
-    "run_count": 1,
-    "title": "CVE-2026-10829: NPort W2150A-W Buffer Overflow",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "48d56e93699e": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "CISA Warns of Actively Exploited Joomla JCE Flaw Allowing PHP Code Execution"
-  },
-  "3c58ff81929f": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day"
-  },
-  "861b1a8ba1f4": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Joomla, LiteSpeed Vulnerabilities Exploited in Attacks"
-  },
-  "113ed3d663c8": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "144 Mastra npm Packages Compromised via Hijacked Contributor Account"
-  },
-  "745d5336d9e9": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Malicious JetBrains Plugins Steal AI API Keys as Chrome Extensions Capture Chatbot Chats"
-  },
-  "6e988ff99023": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Oracle’s Second Monthly Security Updates Deliver 245 Patches"
-  },
-  "875f8530a154": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "3 Recently Patched Fortinet FortiSandbox Vulnerabilities in Hacker Crosshairs"
-  },
-  "20d985b11265": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities"
-  },
-  "785b1d9b1d71": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Microsoft working on Defender patch for RoguePlanet zero-day"
-  },
-  "72bb903b662b": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Kodak confirms data breach claimed by ShinyHunters extortion gang"
-  },
-  "7a59c15146d0": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "UK Social Media Ban for Minors Has Privacy Experts Worried"
-  },
-  "d9a13f4f67e0": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Fileless Phantom Stealer Targets Browser Credentials"
-  },
-  "da779c896435": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Security Community Slams US Ban on Exporting Mythos, Fable"
-  },
-  "cve:CVE-2026-12530": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "CVE-2026-12530 - Improper neutralization of argument delimiters in AWS Bedrock AgentCore Python SDK install_packages()"
-  },
-  "4962ac4f2ceb": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Microsoft Confirms RoguePlanet Defender Zero-Day, Says Patch is in Development"
-  },
-  "d98b519ff7fe": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "CISA orders feds to patch max severity Joomla plugin flaw by Friday"
-  },
-  "3083f3f0c596": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "The Top 10 Attack Surface Exposures in 2026"
-  },
-  "0e5b03fb278b": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Google to use UK and EU user IP addresses for ad personalization"
-  },
-  "3f6fa6dafa4f": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "FortiBleed leak exposes Fortinet VPN credentials for 73,000 devices."
-  },
-  "ea1c4bd396bd": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Crypto Clipper Campaign Abuses Fake Reviews, AI Narrators, and VirusTotal Comments"
-  },
-  "e57cd1a44f1a": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "India's Telegram ban hit the UAE too. Here's how to get around it"
-  },
-  "7479314a74d2": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Why Account Takeovers Are Rising and How to Stop Them"
-  },
-  "086c6b7739d5": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Microsoft confirms Office apps launch issues after June updates"
-  },
-  "ea8fdd0bc2a7": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Junior Hacker Used Tailscale and OpenSSH to Keep Access After His C2 Went Offline"
-  },
-  "135a4e5da1ff": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Adversarial Exposure Validation Turns Security Visibility into Confident Prioritization"
-  },
-  "735378a80cd3": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Read remote repository content with GitHub CLI"
-  },
-  "d392f0d4719c": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Secret scanning updates – June 2026"
-  },
-  "f406b6dfe4ba": {
-    "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
-    "run_count": 1,
-    "title": "Limit open pull requests for users without write access"
-  },
-  "bdf66917bb66": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Attackers hit pair of critical Fortinet vulnerabilities the vendor disclosed in April"
-  },
-  "d413a5e63081": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Enterprise-managed settings now support bypass permission controls"
-  },
-  "34f5df5f6e8b": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Bringing more agent harnesses and frameworks to Cloudflare, starting with Flue"
-  },
-  "fcb2a59e8906": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Auto mode in Copilot Chat available for all users"
-  },
-  "fc39a087935b": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Agent finder for GitHub Copilot now available"
-  },
-  "89b63c14fe83": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Copilot individual plan sign-ups are reopening"
-  },
-  "ddafe46e7bf8": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Webinar Today: How Modern Breaches Bypass MFA and Evade Detection"
-  },
-  "e6e45df084d7": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Introducing the Cloudflare One stack: agent-powered deployment"
-  },
-  "0099d15c26df": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Hostile states behind three-quarters of attacks on Britain's critical infrastructure, cyber chief warns"
-  },
-  "3df1cca6708a": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "GitHub Copilot app generally available"
-  },
-  "9590b8d26ba9": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "1Password Acquires Apono in Reported $250M-$300M Deal"
-  },
-  "74c274056411": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "INC Ransomware Thrives by Mastering the Basics"
-  },
-  "31df979015cb": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Sweeping Credential-Harvesting Heist Compromises 30K+ Fortinet Devices"
-  },
-  "8edb1c6ff993": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "EU grants Ukraine access to cybersecurity reserve for major attacks"
-  },
-  "9a30b25c1095": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Introducing AWS Continuum: Security at machine speed"
-  },
-  "ba8dc96944ba": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Cisco ISE Command Execution",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "c50920ae3be8": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "F5 NGINX Vulnerabilities",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.95
-  },
-  "758d24e92734": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Kodak Data Breach",
-    "last_problem_type": "credential_compromise",
-    "last_affects": "user_data",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11717": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "CVE-2026-11717: Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11718": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "CVE-2026-11718: Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11719": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "CVE-2026-11719: Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "3ac0a58852f4": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "F5 Patches Two Critical NGINX Open Source Flaws Enabling Remote Code Execution"
-  },
-  "7bae433955a0": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Rockwell Automation FactoryTalk Historian Site Edition"
-  },
-  "9018c952f77e": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "AzeoTech DAQFactory"
-  },
-  "8a9fbdd61673": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "AVer PTC cameras"
-  },
-  "f1a066359c2d": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Apollo Pharmacy Blood Glucose Monitoring System APG-01 BT"
-  },
-  "75906738bfa8": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Mitsubishi Electric Co.'s MELSEC iQ-F Series FX5-ENET/IP Ethernet Module"
-  },
-  "2ed2079fc751": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Mitsubishi Electric MELSEC iQ-F Series"
-  },
-  "0bf9298fa335": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "ShapedPlugin update flow hacked to infect WordPress sites"
-  },
-  "596615c2671c": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Nintendo confirms data stolen in WebMD subsidiary cyberattack"
-  },
-  "12c3066bbf93": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Gentlemen ransomware uses multiple EDR killers to disable defenses"
-  },
-  "0433e2131f15": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Klue OAuth breach linked to 'Icarus' Salesforce data theft attacks"
-  },
-  "0da28ea6d09b": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "USB worm spreads crypto-stealing malware via Windows shortcut files"
-  },
-  "453e27cc78d1": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "5 reasons Microsoft 365 backup isn’t enough for business data protection"
-  },
-  "04880645b508": {
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-06-18",
-    "run_count": 1,
-    "title": "Police cleans nearly 15,000 SocGholish-infected sites tied to Evil Corp"
   },
   "b7ff8ff382f0": {
     "first_seen": "2026-06-19",
@@ -16576,8 +16063,8 @@
   },
   "2964a4d67468": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-01",
-    "run_count": 4,
+    "last_seen": "2026-12-16",
+    "run_count": 5,
     "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions"
   },
   "b90166323eaf": {
@@ -17530,8 +17017,8 @@
   },
   "e447a31da35f": {
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-17",
-    "run_count": 1,
+    "last_seen": "2026-12-16",
+    "run_count": 2,
     "title": "GCP-2026-082"
   },
   "cve:CVE-2026-101563": {
@@ -17914,8 +17401,8 @@
   },
   "0cf307d25f38": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
-    "run_count": 1,
+    "last_seen": "2026-12-16",
+    "run_count": 2,
     "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation"
   },
   "d05f62dc17d8": {
@@ -18490,8 +17977,8 @@
   },
   "85852728c6fb": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "run_count": 1,
+    "last_seen": "2026-12-16",
+    "run_count": 2,
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
   },
   "c3c24e12d51b": {
@@ -18571,5 +18058,65 @@
     "last_seen": "2026-12-12",
     "run_count": 1,
     "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package"
+  },
+  "4ce9351ba7e6": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+  },
+  "31c81586c1cc": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
+  },
+  "efa49be01a6c": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Advance Care IP Nurse Call System"
+  },
+  "db222400d00c": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "CISA Malcolm"
+  },
+  "be70860c9a6b": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System"
+  },
+  "cve:CVE-2026-150126": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE"
+  },
+  "cve:CVE-2026-150272": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Syst"
+  },
+  "cve:CVE-2026-151630": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify C"
+  },
+  "cve:CVE-2026-151562": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-C"
+  },
+  "cve:CVE-2026-151629": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "run_count": 1,
+    "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows"
   }
 }

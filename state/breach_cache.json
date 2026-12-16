@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T10:58:11.588681+00:00",
+  "fetched_at": "2026-12-16T01:01:15.273526+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -6621,6 +6621,26 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#Fluke",
       "summary": "In July 2026, electronic test and measurement equipment company Fluke was targeted in a ShinyHunters \"pay or leak\" extortion campaign. The group subsequently published more than 100GB of data allegedly taken from the company. The corpus contained largely corporate contact information, including over 800k unique email addresses, names, phone numbers and physical addresses. A large collection of sup",
       "action": "monitor"
+    },
+    {
+      "id": "hibp:fnatic-2026-12-11",
+      "name": "Fnatic",
+      "title": "Fnatic",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "affected_count": 269727,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Geographic locations",
+        "Passwords",
+        "Purchases",
+        "Social media profiles",
+        "Usernames"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#Fnatic",
+      "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. Fnatic confirmed the exposure of personal information, attributing the breach to \"a sophisticated, AI-assisted cyber at",
+      "action": "rotate"
     },
     {
       "id": "hibp:robloxdeveloperconference2024-2024-07-04",

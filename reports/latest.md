@@ -1,81 +1,76 @@
 ---
-generated_at: 2026-12-12T10:58:11.152332+00:00
+generated_at: 2026-12-16T01:01:14.817014+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CISA Adds One Known Exploited Vulnerability to Catalog (risk: 70)
+## CISA Adds Two Known Exploited Vulnerabilities to Catalog (risk: 70)
 1 related updates.
 
-- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
+- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
-## Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching (risk: 70)
+## Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack (risk: 70)
 1 related updates.
 
-- [Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching)
+- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
 
-## CISA Adds Four Known Exploited Vulnerabilities to Catalog (risk: 70)
+## Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex (risk: 70)
 1 related updates.
 
-- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+- [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
 
-## CISA Adds One Known Exploited Vulnerability to Catalog (risk: 70)
+## Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers (risk: 70)
 1 related updates.
 
-- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
+- [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
-## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation (risk: 70)
+## Advance Care IP Nurse Call System (risk: 70)
 1 related updates.
 
-- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
-
-## F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability (risk: 70)
-1 related updates.
-
-- [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
-
-## Sunhillo Sureline (risk: 70)
-1 related updates.
-
-- [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
-
-## Systerel S2OPC (risk: 70)
-1 related updates.
-
-- [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
-
-## CyberPower Systems PowerPanel Business Edition (PPBE) (risk: 70)
-1 related updates.
-
-- [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
-
-## CISA Adds Six Known Exploited Vulnerabilities to Catalog (risk: 70)
-1 related updates.
-
-- [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
+- [Advance Care IP Nurse Call System](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01)
 
 ## CISA Malcolm (risk: 70)
 1 related updates.
 
-- [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
+- [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01)
 
-## TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution (risk: 70)
+## Siemens SENTRON 7KT PAC1261 Data Manager (risk: 55)
 1 related updates.
 
-- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+- [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
 
-## CEFALY Connected (risk: 70)
+## Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System (risk: 40)
 1 related updates.
 
-- [CEFALY Connected](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
+- [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
 
-## 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian (risk: 60)
+## Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: (risk: 40)
 1 related updates.
 
-- [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
+- [Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE](https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/)
 
-## CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package (risk: 60)
+## CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager (risk: 40)
 1 related updates.
 
-- [CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package](https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/)
+- [CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Syst](https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/)
+
+## Siemens Private Mendix Platform (risk: 40)
+1 related updates.
+
+- [Siemens Private Mendix Platform](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09)
+
+## CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI (risk: 40)
+1 related updates.
+
+- [CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify C](https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/)
+
+## Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804) (risk: 40)
+1 related updates.
+
+- [Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-C](https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/)
+
+## CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows (risk: 40)
+1 related updates.
+
+- [CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows](https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/)
