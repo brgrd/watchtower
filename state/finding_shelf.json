@@ -239,215 +239,11 @@
     "last_affects": "application",
     "last_classification_confidence": 0.9
   },
-  "b7ff8ff382f0": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "Apple Patches Beats Studio Buds Flaw Letting Nearby Attackers Spy via Microphone"
-  },
-  "1f52e74f114a": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "Splunk Enterprise Vulnerability Exploited in Attacks Days After Disclosure"
-  },
   "cve:CVE-2026-47262": {
     "first_seen": "2026-06-19",
     "last_seen": "2026-10-09",
     "run_count": 3,
     "title": "Issue with containerd CRI Plugin - CVE-2026-50195, CVE-2026-53488, CVE-2026-53492, CVE-2026-53489, CVE-2026-47262"
-  },
-  "98f3c46dd71a": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "GCP-2026-008"
-  },
-  "fba7782a8ad8": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "GCP-2026-013"
-  },
-  "c2a8c43dada9": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CISA: Splunk Enterprise flaw actively exploited, patch by Sunday"
-  },
-  "10e5be2a93f0": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "Cybersecurity Firms Impacted by Klue Supply Chain Attack"
-  },
-  "7e064eb76058": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "GCP-2026-037"
-  },
-  "701bf70ec7e8": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CISA warns Fortinet users to secure devices after FortiBleed leak"
-  },
-  "4d145c3fc483": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "NY man charged after harassing college student with AI-generated nudes"
-  },
-  "41287956803c": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "Salesforce Disables Klue App Integration After OAuth Token Abuse Exposes Customer Data"
-  },
-  "450434a28d8a": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "FortiBleed: 86,000 Fortinet Device Credentials Compromised"
-  },
-  "c65413befe62": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "Cisco to Acquire WideField Security to Boost Splunk’s Agentic SOC"
-  },
-  "20fbed84c3ca": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "15,000 WordPress Websites Cleaned Up in SocGholish Botnet Takedown"
-  },
-  "cve:CVE-2026-45469": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45469: Microsoft Excel RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-45475": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45475: Microsoft Office RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-45472": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45472: Microsoft Office for Android RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-45471": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45471 Microsoft Word Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-45474": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45474 Microsoft Office Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-45486": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45486 Microsoft Word Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-45485": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45485 Microsoft Office Information Disclosure Vulnerability"
-  },
-  "cve:CVE-2026-44817": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44817 Microsoft Excel Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-44818": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44818 Microsoft Excel Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-44819": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44819 Microsoft Office Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-44820": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44820 Microsoft Excel Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-44821": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44821 Microsoft Office Information Disclosure Vulnerability"
-  },
-  "cve:CVE-2026-44823": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44823 Microsoft Excel Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-44824": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-44824 Microsoft Office Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-45456": {
-    "first_seen": "2026-06-19",
-    "last_seen": "2026-06-19",
-    "run_count": 1,
-    "title": "CVE-2026-45456 Microsoft Outlook and Word Remote Code Execution Vulnerability"
-  },
-  "cve:CVE-2026-56080": {
-    "first_seen": "2026-06-20",
-    "last_seen": "2026-06-20",
-    "run_count": 1,
-    "title": "CVE-2026-56080: Capgo Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-11551": {
-    "first_seen": "2026-06-20",
-    "last_seen": "2026-06-20",
-    "run_count": 1,
-    "title": "CVE-2026-11551: Branda Privilege Escalation",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-9843": {
-    "first_seen": "2026-06-20",
-    "last_seen": "2026-06-20",
-    "run_count": 1,
-    "title": "CVE-2026-9843: Database for Contact Form 7 Data Disclosure",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
   },
   "cve:CVE-2026-48908": {
     "first_seen": "2026-06-20",
@@ -457,15 +253,6 @@
     "last_problem_type": "rce",
     "last_affects": "application",
     "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12673": {
-    "first_seen": "2026-06-20",
-    "last_seen": "2026-06-20",
-    "run_count": 1,
-    "title": "CVE-2026-12673: Liquidfiles Broken Access Control",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "user_data",
-    "last_classification_confidence": 0.8
   },
   "3da7a8ec7498": {
     "first_seen": "2026-06-21",
@@ -18121,8 +17908,8 @@
   },
   "498aa7bc4391": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "run_count": 1,
+    "last_seen": "2026-12-18",
+    "run_count": 2,
     "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks"
   },
   "437fa30365cd": {
@@ -18130,5 +17917,77 @@
     "last_seen": "2026-12-16",
     "run_count": 1,
     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+  },
+  "3284425150a6": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "DPS Telecom NetGuardian832-G5"
+  },
+  "c883ee3d2931": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Inductive Automation Ignition"
+  },
+  "2db0f6bbc7e6": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+  },
+  "89beeece4c62": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
+  },
+  "dd74c14c8f1f": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "OFFIS DCMTK"
+  },
+  "299a010c86e2": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Netis Systems MW5360"
+  },
+  "0388241530e7": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Tozed Kangwei ZLT X300 5G CPE Router"
+  },
+  "afddf59cddb6": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
+  },
+  "3fbcc585f27d": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Crebri Technologies ERP"
+  },
+  "8aba66f5df98": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Oxford Instruments Imaris Viewer"
+  },
+  "43fe8a59f5a6": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "LPD-MAX LPD-503"
+  },
+  "93cca9eeee3b": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog"
   }
 }
