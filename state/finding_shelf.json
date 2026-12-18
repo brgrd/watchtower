@@ -15850,8 +15850,8 @@
   },
   "2964a4d67468": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-16",
-    "run_count": 5,
+    "last_seen": "2026-12-18",
+    "run_count": 6,
     "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions"
   },
   "b90166323eaf": {
@@ -17989,5 +17989,71 @@
     "last_seen": "2026-12-18",
     "run_count": 1,
     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog"
+  },
+  "236f9f244c95": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+  },
+  "7ee8aadc10de": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+  },
+  "2737867974fb": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+  },
+  "c2cb34d86e4e": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog"
+  },
+  "47f1d521cf21": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
+  },
+  "a39d774b8fe3": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+  },
+  "8da7d891426c": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen"
+  },
+  "cve:CVE-2026-155687": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-15568"
+  },
+  "cve:CVE-2026-155221": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)"
+  },
+  "cve:CVE-2026-154233": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-"
+  },
+  "cve:CVE-2026-144287": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "run_count": 1,
+    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP"
   }
 }

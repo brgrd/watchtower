@@ -1,71 +1,71 @@
 ---
-generated_at: 2026-12-18T01:24:04.911159+00:00
+generated_at: 2026-12-18T23:34:10.682073+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## DPS Telecom NetGuardian832-G5 (risk: 70)
+## Concurrency in the Linux IP stack using RSS and IP fragmentation (risk: 85)
 1 related updates.
 
-- [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+- [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 
-## Inductive Automation Ignition (risk: 70)
+## CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal (risk: 70)
 1 related updates.
 
-- [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+- [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
-## CISA Adds Three Known Exploited Vulnerabilities to Catalog (risk: 70)
+## SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability (risk: 70)
 1 related updates.
 
-- [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+- [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
 
-## Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts (risk: 70)
+## Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts (risk: 70)
 1 related updates.
 
-- [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+- [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
 
-## Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls (risk: 70)
+## Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution (risk: 70)
 1 related updates.
 
-- [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+- [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
 
-## OFFIS DCMTK (risk: 70)
+## CISA Adds 10 Known Exploited Vulnerabilities to Catalog (risk: 70)
 1 related updates.
 
-- [OFFIS DCMTK](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01)
+- [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
-## Netis Systems MW5360 (risk: 70)
+## Second Anthropic-Found Drupal Flaw Comes Under Attack (risk: 70)
 1 related updates.
 
-- [Netis Systems MW5360](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
+- [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/)
 
-## Tozed Kangwei ZLT X300 5G CPE Router (risk: 70)
+## Barracuda Warns of Third Exploited ESG Vulnerability Since November (risk: 70)
 1 related updates.
 
-- [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
+- [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)
 
-## Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching (risk: 70)
+## British tax agency was hacked and never told 8.5 million people their data was stolen (risk: 70)
 1 related updates.
 
-- [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+- [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
 
-## Crebri Technologies ERP (risk: 70)
+## Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688) (risk: 60)
 1 related updates.
 
-- [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+- [Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-15568](https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/)
 
-## Oxford Instruments Imaris Viewer (risk: 70)
+## Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222) (risk: 60)
 1 related updates.
 
-- [Oxford Instruments Imaris Viewer](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02)
+- [Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)](https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/)
 
-## LPD-MAX LPD-503 (risk: 70)
+## Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235) (risk: 40)
 1 related updates.
 
-- [LPD-MAX LPD-503](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04)
+- [Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-](https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/)
 
-## CISA Adds 22 Known Exploited Vulnerabilities to Catalog (risk: 70)
+## CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP (risk: 40)
 1 related updates.
 
-- [CISA Adds 22 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
+- [CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP](https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/)
