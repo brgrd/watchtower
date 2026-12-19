@@ -18022,5 +18022,29 @@
     "last_seen": "2026-12-19",
     "run_count": 1,
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+  },
+  "52693e04a1f6": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "run_count": 1,
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
+  },
+  "9280fff41acf": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "run_count": 1,
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree"
+  },
+  "7efde3ca3ce8": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "run_count": 1,
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+  },
+  "31f6bc1051f1": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "run_count": 1,
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
   }
 }
