@@ -17899,5 +17899,95 @@
     "last_seen": "2026-12-19",
     "run_count": 1,
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
+  },
+  "cve:CVE-2026-155978": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-155978"
+  },
+  "cve:CVE-2026-100742": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-100742"
+  },
+  "cve:CVE-2026-116024": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-116024"
+  },
+  "cve:CVE-2026-127464": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-127464"
+  },
+  "cve:CVE-2026-127465": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-127465"
+  },
+  "cve:CVE-2026-127503": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-127503"
+  },
+  "cve:CVE-2026-127504": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-127504"
+  },
+  "cve:CVE-2026-127586": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-127586"
+  },
+  "cve:CVE-2026-137775": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-137775"
+  },
+  "cve:CVE-2026-150979": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-150979"
+  },
+  "cve:CVE-2026-152339": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-152339"
+  },
+  "cve:CVE-2026-152346": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-152346"
+  },
+  "cve:CVE-2026-152444": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-152444"
+  },
+  "cve:CVE-2026-152449": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-152449"
+  },
+  "cve:CVE-2026-152478": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "run_count": 1,
+    "title": "CVE-2026-152478"
   }
 }
