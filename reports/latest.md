@@ -1,81 +1,46 @@
 ---
-generated_at: 2026-12-20T23:22:05.166273+00:00
+generated_at: 2026-12-21T22:30:48.980697+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CVE-2026-155978 (risk: 85)
+## GCP-2026-094 (risk: 55)
 1 related updates.
 
-- [CVE-2026-155978](https://nvd.nist.gov/vuln/detail/CVE-2026-155978)
+- [GCP-2026-094](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-094)
 
-## CVE-2026-100742 (risk: 70)
+## GCP-2026-095 (risk: 55)
 1 related updates.
 
-- [CVE-2026-100742](https://nvd.nist.gov/vuln/detail/CVE-2026-100742)
+- [GCP-2026-095](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-095)
 
-## CVE-2026-116024 (risk: 70)
+## GCP-2026-089 (risk: 55)
 1 related updates.
 
-- [CVE-2026-116024](https://nvd.nist.gov/vuln/detail/CVE-2026-116024)
+- [GCP-2026-089](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-089)
 
-## CVE-2026-127464 (risk: 70)
+## GCP-2026-078 (risk: 40)
 1 related updates.
 
-- [CVE-2026-127464](https://nvd.nist.gov/vuln/detail/CVE-2026-127464)
+- [GCP-2026-078](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078)
 
-## CVE-2026-127465 (risk: 70)
+## GCP-2026-081 (risk: 40)
 1 related updates.
 
-- [CVE-2026-127465](https://nvd.nist.gov/vuln/detail/CVE-2026-127465)
+- [GCP-2026-081](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-081)
 
-## CVE-2026-127503 (risk: 70)
+## CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server (risk: 40)
 1 related updates.
 
-- [CVE-2026-127503](https://nvd.nist.gov/vuln/detail/CVE-2026-127503)
+- [CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/)
 
-## CVE-2026-127504 (risk: 70)
+## GCP-2026-101 (risk: 40)
 1 related updates.
 
-- [CVE-2026-127504](https://nvd.nist.gov/vuln/detail/CVE-2026-127504)
+- [GCP-2026-101](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-101)
 
-## CVE-2026-127586 (risk: 70)
+## GCP-2026-072 (risk: 40)
 1 related updates.
 
-- [CVE-2026-127586](https://nvd.nist.gov/vuln/detail/CVE-2026-127586)
-
-## CVE-2026-137775 (risk: 70)
-1 related updates.
-
-- [CVE-2026-137775](https://nvd.nist.gov/vuln/detail/CVE-2026-137775)
-
-## CVE-2026-150979 (risk: 70)
-1 related updates.
-
-- [CVE-2026-150979](https://nvd.nist.gov/vuln/detail/CVE-2026-150979)
-
-## CVE-2026-152339 (risk: 70)
-1 related updates.
-
-- [CVE-2026-152339](https://nvd.nist.gov/vuln/detail/CVE-2026-152339)
-
-## CVE-2026-152346 (risk: 70)
-1 related updates.
-
-- [CVE-2026-152346](https://nvd.nist.gov/vuln/detail/CVE-2026-152346)
-
-## CVE-2026-152444 (risk: 70)
-1 related updates.
-
-- [CVE-2026-152444](https://nvd.nist.gov/vuln/detail/CVE-2026-152444)
-
-## CVE-2026-152449 (risk: 70)
-1 related updates.
-
-- [CVE-2026-152449](https://nvd.nist.gov/vuln/detail/CVE-2026-152449)
-
-## CVE-2026-152478 (risk: 70)
-1 related updates.
-
-- [CVE-2026-152478](https://nvd.nist.gov/vuln/detail/CVE-2026-152478)
+- [GCP-2026-072](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-072)

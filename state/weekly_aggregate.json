@@ -1,8 +1,8 @@
 {
-  "rebuilt_at": "2026-12-20T01:48:03.637174+00:00",
-  "window_days": 6,
-  "total_cards": 58,
-  "unique_cves": 18,
+  "rebuilt_at": "2026-12-21T22:30:49.053882+00:00",
+  "window_days": 7,
+  "total_cards": 66,
+  "unique_cves": 33,
   "active_domains": [
     "ai_threat",
     "cloud_iam",
@@ -11,20 +11,86 @@
     "identity",
     "os_kernel",
     "pkg_maven",
+    "pkg_npm",
     "pkg_nuget",
     "supply_chain",
     "web_framework"
   ],
-  "most_active_day": "2026-12-12",
+  "most_active_day": "2026-12-20",
   "day_counts": {
+    "2026-12-21": 8,
+    "2026-12-20": 15,
     "2026-12-19": 0,
     "2026-12-18": 13,
     "2026-12-17": 13,
     "2026-12-16": 3,
-    "2026-12-15": 14,
-    "2026-12-12": 15
+    "2026-12-15": 14
   },
   "top_cves": [
+    {
+      "cve": "CVE-2026-155803",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-155978",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-100742",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-116024",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-127464",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-127465",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-127503",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-127504",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-127586",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-137775",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-150979",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-152339",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-152346",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-152444",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-152449",
+      "count": 1
+    },
+    {
+      "cve": "CVE-2026-152478",
+      "count": 1
+    },
     {
       "cve": "CVE-2026-155687",
       "count": 1
@@ -40,64 +106,8 @@
     {
       "cve": "CVE-2026-155222",
       "count": 1
-    },
-    {
-      "cve": "CVE-2026-154233",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-154234",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-154235",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-144287",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-150126",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-150290",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-150291",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-150272",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-151630",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-151562",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-152803",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-152804",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-151629",
-      "count": 1
-    },
-    {
-      "cve": "CVE-2026-146623",
-      "count": 1
     }
   ],
   "weekly_summary": "Over the past 7 days, our security landscape has been characterized by a diverse range of vulnerabilities, with 17 unique CVEs tracked across various domains, including Cloud and IAM, Containers and K8s, OS and Kernel, npm and Node, PyPI and Python, and Web and Servers. The most frequently seen CVEs, each occurring once, include CVE-2026-73043, CVE-2026-73047, and others, highlighting the broad scope of potential threats. Notably, the majority of these findings were concentrated on a single day, August 16, 2026, underscoring the importance of ongoing vigilance in our security posture.",
-  "weekly_summary_ts": "2026-12-20"
+  "weekly_summary_ts": "2026-12-21"
 }

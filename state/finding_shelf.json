@@ -248,78 +248,6 @@
     "last_affects": "application",
     "last_classification_confidence": 0.9
   },
-  "db6df5686c22": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Malicious npm Packages Pose as PostCSS Tools to Deliver Windows RAT"
-  },
-  "05a1568c324d": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "WhatsApp VBScript Campaign Uses Fake Documents to Install ManageEngine RMM Tool"
-  },
-  "b29f3f31922d": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "FFmpeg PixelSmash Flaw Allows RCE on Video Players, Media Servers, NAS Appliances"
-  },
-  "23d1d5cf515c": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Algerian Man Extradited to US for Running Cybercrime Marketplaces"
-  },
-  "d34b3519e895": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "OpenAI Expands Daybreak With GPT-5.5-Cyber to Help Defenders Patch Security Flaws"
-  },
-  "034e9b02b2a0": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "OpenAI Refocuses Cybersecurity Efforts on Patching Over Discovery"
-  },
-  "24ab890fb7ce": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Russian Initial Access Broker Behind FortiBleed Campaign"
-  },
-  "e1c17b468efa": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Canadian Electricity Provider London Hydro Discloses Data Breach"
-  },
-  "2d6c948ab016": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Trump Signs Executive Order Accelerating Post-Quantum Cryptography Migration"
-  },
-  "771a9549d357": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "When a vendor's breach becomes yours: lessons from the Klue incident"
-  },
-  "d2080b60042c": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Xsolis Data Breach Affects 1.4 Million Individuals"
-  },
-  "32d87aebd57f": {
-    "first_seen": "2026-06-23",
-    "last_seen": "2026-06-23",
-    "run_count": 1,
-    "title": "Announcing Agentic Development Security (ADS)"
-  },
   "cve:CVE-2026-34910": {
     "first_seen": "2026-06-23",
     "last_seen": "2026-06-24",
@@ -15058,8 +14986,8 @@
   },
   "856f8a5fb1ec": {
     "first_seen": "2026-10-21",
-    "last_seen": "2026-11-21",
-    "run_count": 10,
+    "last_seen": "2026-12-21",
+    "run_count": 11,
     "title": "PHP2Shell: Mass Exploitation Looms for Leaked Critical PHP Flaws"
   },
   "cve:CVE-2026-112408": {
@@ -15658,8 +15586,8 @@
   },
   "2964a4d67468": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-18",
-    "run_count": 6,
+    "last_seen": "2026-12-21",
+    "run_count": 7,
     "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions"
   },
   "b90166323eaf": {
@@ -16210,8 +16138,8 @@
   },
   "39ea431ef563": {
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-21",
-    "run_count": 2,
+    "last_seen": "2026-12-21",
+    "run_count": 3,
     "title": "GCP-2026-081"
   },
   "cve:CVE-2026-100307": {
@@ -16756,8 +16684,8 @@
   },
   "ad497e7529ee": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-21",
-    "run_count": 2,
+    "last_seen": "2026-12-21",
+    "run_count": 3,
     "title": "GCP-2026-087"
   },
   "cve:CVE-2026-132825": {
@@ -17989,5 +17917,29 @@
     "last_seen": "2026-12-20",
     "run_count": 1,
     "title": "CVE-2026-152478"
+  },
+  "f9c0a0fc4452": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "run_count": 1,
+    "title": "GCP-2026-094"
+  },
+  "0e288163ae6f": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "run_count": 1,
+    "title": "GCP-2026-095"
+  },
+  "cve:CVE-2026-155803": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "run_count": 1,
+    "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server"
+  },
+  "79efa726cc1b": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "run_count": 1,
+    "title": "GCP-2026-101"
   }
 }
