@@ -110,15 +110,6 @@
     "last_affects": "framework",
     "last_classification_confidence": 0.95
   },
-  "cve:CVE-2026-20245": {
-    "first_seen": "2026-06-05",
-    "last_seen": "2026-06-25",
-    "run_count": 3,
-    "title": "CVE-2026-20245: Cisco SD-WAN Vuln",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-7191": {
     "first_seen": "2026-06-05",
     "last_seen": "2026-09-24",
@@ -259,51 +250,6 @@
     "last_seen": "2026-10-13",
     "run_count": 7,
     "title": "GCP-2026-041"
-  },
-  "cve:CVE-2026-39894": {
-    "first_seen": "2026-06-25",
-    "last_seen": "2026-06-25",
-    "run_count": 1,
-    "title": "CVE-2026-39894: Cacti RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-39897": {
-    "first_seen": "2026-06-25",
-    "last_seen": "2026-06-25",
-    "run_count": 1,
-    "title": "CVE-2026-39897: Cacti RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-42005": {
-    "first_seen": "2026-06-25",
-    "last_seen": "2026-06-25",
-    "run_count": 1,
-    "title": "CVE-2026-42005: DNS Unlimited Memory Allocation",
-    "last_problem_type": "dos",
-    "last_affects": "network",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-40208": {
-    "first_seen": "2026-06-25",
-    "last_seen": "2026-06-25",
-    "run_count": 1,
-    "title": "CVE-2026-40208: DoH3 Query Delay",
-    "last_problem_type": "dos",
-    "last_affects": "network",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-33612": {
-    "first_seen": "2026-06-25",
-    "last_seen": "2026-06-25",
-    "run_count": 1,
-    "title": "CVE-2026-33612: Crafted Zone ZoneToCache Function",
-    "last_problem_type": "data_tampering",
-    "last_affects": "network",
-    "last_classification_confidence": 0.9
   },
   "cve:CVE-2026-12569": {
     "first_seen": "2026-06-26",
@@ -17431,8 +17377,8 @@
   },
   "2737867974fb": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "run_count": 1,
+    "last_seen": "2026-12-23",
+    "run_count": 2,
     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
   },
   "c2cb34d86e4e": {
@@ -17638,5 +17584,11 @@
     "last_seen": "2026-12-22",
     "run_count": 1,
     "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack"
+  },
+  "cve:CVE-2026-158040": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "run_count": 1,
+    "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library"
   }
 }
