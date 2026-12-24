@@ -101,15 +101,6 @@
     "last_affects": "framework",
     "last_classification_confidence": 0.9
   },
-  "cve:CVE-2026-20230": {
-    "first_seen": "2026-06-04",
-    "last_seen": "2026-06-26",
-    "run_count": 3,
-    "title": "CVE-2026-20230: Cisco Unified CM RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.95
-  },
   "cve:CVE-2026-7191": {
     "first_seen": "2026-06-05",
     "last_seen": "2026-09-24",
@@ -250,261 +241,6 @@
     "last_seen": "2026-10-13",
     "run_count": 7,
     "title": "GCP-2026-041"
-  },
-  "cve:CVE-2026-12569": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-12569 — PTC Windchill and FlexPLM Improper Input Validation Vulnerability"
-  },
-  "8077495f4fa1": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "npm adds preventive account protection for high-impact accounts"
-  },
-  "fa0f01752017": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Anthropic is testing desktop-like Claude Cowork for mobile"
-  },
-  "57c7ff4da138": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Poland busts SIM-swapping gang tied to millions in crypto theft"
-  },
-  "f197419aa5b2": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Order-tracking app Shop abused to push callback phishing attacks"
-  },
-  "121a6e1bacb5": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Microsoft quietly extends free Windows 10 ESU support to October 2027"
-  },
-  "93f9f66c08fc": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Chrome Ad Blocker with 10M+ Installs Found with Dormant Script Injection Capability"
-  },
-  "3aba80f5cb51": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Bluekit phishing kit adopts browser-in-the-middle for login theft"
-  },
-  "69bba18eb1e0": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "PirloTV sports piracy network disrupted as 44 domains seized"
-  },
-  "8e7b73f6e6f7": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "ThreatsDay Bulletin: Smart TV Proxyware, 24-Year curl Bug, AI Crime Forums + 13 More Stories"
-  },
-  "9207b3b5c5d6": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "New macOS malware embeds fake errors to confuse AI analysis tools"
-  },
-  "f4df5f88c87b": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Copilot code review: Analysis depth and efficiency updates"
-  },
-  "dcf57373add6": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "Enterprise-managed settings now support strictKnownMarketplaces in VS Code and GitHub Copilot CLI"
-  },
-  "b41752a50db9": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "The Four Elevations of Effective Fraud Prevention"
-  },
-  "cve:CVE-2021-47986": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2021-47986"
-  },
-  "cve:CVE-2025-71338": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71338"
-  },
-  "2d484b291cb3": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "First-Ever Exploitation of PTC Windchill Vulnerability Discovered in the Wild"
-  },
-  "cve:CVE-2025-71327": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71327"
-  },
-  "cve:CVE-2025-71333": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71333"
-  },
-  "cve:CVE-2026-13282": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-13282"
-  },
-  "cve:CVE-2021-47987": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2021-47987"
-  },
-  "cve:CVE-2025-71340": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71340"
-  },
-  "cve:CVE-2025-71324": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71324"
-  },
-  "cve:CVE-2020-37256": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2020-37256"
-  },
-  "cve:CVE-2025-71328": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71328"
-  },
-  "cve:CVE-2025-71335": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71335"
-  },
-  "cve:CVE-2026-12975": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-12975"
-  },
-  "cve:CVE-2026-10098": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-10098"
-  },
-  "cve:CVE-2025-71334": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2025-71334"
-  },
-  "cve:CVE-2026-48928": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-48928: Node.js Hostname Matching",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-48619": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-48619: Node.js HTTP/2 Client",
-    "last_problem_type": "dos",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-48615": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-48615: Node.js Proxy Tunnel Error Handling",
-    "last_problem_type": "credential_compromise",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-46331": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-46331: Linux pedit COW",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.4
-  },
-  "cve:CVE-2026-6658": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-6658: jupyter/nbconvert",
-    "last_problem_type": "misconfiguration",
-    "last_affects": "application",
-    "last_classification_confidence": 0.4
-  },
-  "cve:CVE-2026-57918": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-57918: libnfs",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.4
-  },
-  "cve:CVE-2026-57914": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-57914: Apache Kerby RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-57915": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-57915: Apache Kerby Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-13426": {
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-06-26",
-    "run_count": 1,
-    "title": "CVE-2026-13426: Mattermost RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
   },
   "bdedf724888c": {
     "first_seen": "2026-06-27",
@@ -16321,8 +16057,8 @@
   },
   "ad497e7529ee": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-21",
-    "run_count": 3,
+    "last_seen": "2026-12-24",
+    "run_count": 4,
     "title": "GCP-2026-087"
   },
   "cve:CVE-2026-132825": {
@@ -17575,8 +17311,8 @@
   },
   "79efa726cc1b": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "run_count": 1,
+    "last_seen": "2026-12-24",
+    "run_count": 2,
     "title": "GCP-2026-101"
   },
   "eead874004be": {
@@ -17590,5 +17326,17 @@
     "last_seen": "2026-12-23",
     "run_count": 1,
     "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library"
+  },
+  "d58702f09f3c": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "run_count": 1,
+    "title": "GCP-2026-102"
+  },
+  "86067886aa90": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "run_count": 1,
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
   }
 }

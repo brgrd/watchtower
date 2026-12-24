@@ -1,16 +1,26 @@
 ---
-generated_at: 2026-12-23T00:21:03.523289+00:00
+generated_at: 2026-12-24T01:20:38.759120+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CISA Adds Two Known Exploited Vulnerabilities to Catalog (risk: 70)
+## GCP-2026-102 (risk: 55)
 1 related updates.
 
-- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+- [GCP-2026-102](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-102)
 
-## CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library (risk: 60)
+## GCP-2026-087 (risk: 55)
 1 related updates.
 
-- [CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library](https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/)
+- [GCP-2026-087](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-087)
+
+## Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords (risk: 40)
+1 related updates.
+
+- [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+
+## Defending against a critical JSON.parse vulnerability in Node.js (risk: 40)
+1 related updates.
+
+- [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
