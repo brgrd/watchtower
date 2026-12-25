@@ -1,21 +1,81 @@
 ---
-generated_at: 2026-12-25T10:14:57.559020+00:00
+generated_at: 2026-12-25T22:44:23.386223+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw (risk: 70)
+## CVE-2026-159543 (risk: 70)
 1 related updates.
 
-- [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+- [CVE-2026-159543](https://nvd.nist.gov/vuln/detail/CVE-2026-159543)
 
-## Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files (risk: 70)
+## CVE-2026-159544 (risk: 70)
 1 related updates.
 
-- [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+- [CVE-2026-159544](https://nvd.nist.gov/vuln/detail/CVE-2026-159544)
 
-## iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap (risk: 40)
+## CVE-2026-159545 (risk: 70)
 1 related updates.
 
-- [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+- [CVE-2026-159545](https://nvd.nist.gov/vuln/detail/CVE-2026-159545)
+
+## CVE-2026-159653 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159653](https://nvd.nist.gov/vuln/detail/CVE-2026-159653)
+
+## CVE-2026-159677 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159677](https://nvd.nist.gov/vuln/detail/CVE-2026-159677)
+
+## CVE-2026-94234 (risk: 70)
+1 related updates.
+
+- [CVE-2026-94234](https://nvd.nist.gov/vuln/detail/CVE-2026-94234)
+
+## CVE-2026-144150 (risk: 70)
+1 related updates.
+
+- [CVE-2026-144150](https://nvd.nist.gov/vuln/detail/CVE-2026-144150)
+
+## CVE-2026-159654 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159654](https://nvd.nist.gov/vuln/detail/CVE-2026-159654)
+
+## CVE-2026-159655 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159655](https://nvd.nist.gov/vuln/detail/CVE-2026-159655)
+
+## CVE-2026-159656 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159656](https://nvd.nist.gov/vuln/detail/CVE-2026-159656)
+
+## CVE-2026-159657 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159657](https://nvd.nist.gov/vuln/detail/CVE-2026-159657)
+
+## CVE-2026-108509 (risk: 70)
+1 related updates.
+
+- [CVE-2026-108509](https://nvd.nist.gov/vuln/detail/CVE-2026-108509)
+
+## CVE-2026-159684 (risk: 70)
+1 related updates.
+
+- [CVE-2026-159684](https://nvd.nist.gov/vuln/detail/CVE-2026-159684)
+
+## CVE-2026-152587 (risk: 70)
+1 related updates.
+
+- [CVE-2026-152587](https://nvd.nist.gov/vuln/detail/CVE-2026-152587)
+
+## CVE-2026-157001 (risk: 70)
+1 related updates.
+
+- [CVE-2026-157001](https://nvd.nist.gov/vuln/detail/CVE-2026-157001)

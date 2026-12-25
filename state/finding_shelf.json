@@ -17293,5 +17293,95 @@
     "last_seen": "2026-12-25",
     "run_count": 1,
     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+  },
+  "cve:CVE-2026-159543": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159543"
+  },
+  "cve:CVE-2026-159544": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159544"
+  },
+  "cve:CVE-2026-159545": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159545"
+  },
+  "cve:CVE-2026-159653": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159653"
+  },
+  "cve:CVE-2026-159677": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159677"
+  },
+  "cve:CVE-2026-94234": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-94234"
+  },
+  "cve:CVE-2026-144150": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-144150"
+  },
+  "cve:CVE-2026-159654": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159654"
+  },
+  "cve:CVE-2026-159655": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159655"
+  },
+  "cve:CVE-2026-159656": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159656"
+  },
+  "cve:CVE-2026-159657": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159657"
+  },
+  "cve:CVE-2026-108509": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-108509"
+  },
+  "cve:CVE-2026-159684": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-159684"
+  },
+  "cve:CVE-2026-152587": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-152587"
+  },
+  "cve:CVE-2026-157001": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "run_count": 1,
+    "title": "CVE-2026-157001"
   }
 }
