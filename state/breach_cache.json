@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T01:20:39.179178+00:00",
+  "fetched_at": "2026-12-25T10:14:58.234397+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -3298,6 +3298,28 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#Catwatchful",
       "summary": "In June 2025, spyware maker Catwatchful suffered a data breach that exposed over 60k customer records. The breach was due to a SQL injection vulnerability that enabled email addresses and plain text passwords to be extracted from the system.",
       "action": "rotate"
+    },
+    {
+      "id": "hibp:ccijp-2026-12-21",
+      "name": "CCIJP",
+      "title": "CCIJP",
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "affected_count": 84944,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Genders",
+        "Names",
+        "Nationalities",
+        "Phone numbers",
+        "Photos",
+        "Physical addresses",
+        "Places of birth"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#CCIJP",
+      "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum. Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed that a compromised account had been used to access other users' data. The breach exposed over 156k records of current, former and retired journalists, including 85k ",
+      "action": "monitor"
     },
     {
       "id": "hibp:cdprojektred-2016-03-01",

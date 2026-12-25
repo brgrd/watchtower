@@ -1,26 +1,21 @@
 ---
-generated_at: 2026-12-24T01:20:38.759120+00:00
+generated_at: 2026-12-25T10:14:57.559020+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## GCP-2026-102 (risk: 55)
+## Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw (risk: 70)
 1 related updates.
 
-- [GCP-2026-102](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-102)
+- [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
-## GCP-2026-087 (risk: 55)
+## Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files (risk: 70)
 1 related updates.
 
-- [GCP-2026-087](https://docs.cloud.google.com/support/bulletins/index#gcp-2026-087)
+- [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
-## Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords (risk: 40)
+## iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap (risk: 40)
 1 related updates.
 
-- [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
-
-## Defending against a critical JSON.parse vulnerability in Node.js (risk: 40)
-1 related updates.
-
-- [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
+- [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
