@@ -1,81 +1,81 @@
 ---
-generated_at: 2026-12-27T00:34:02.240387+00:00
+generated_at: 2026-12-27T23:42:07.541884+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## CVE-2026-90666 (risk: 70)
+## CVE-2026-160138 (risk: 90)
 1 related updates.
 
-- [CVE-2026-90666](https://nvd.nist.gov/vuln/detail/CVE-2026-90666)
+- [CVE-2026-160138](https://nvd.nist.gov/vuln/detail/CVE-2026-160138)
 
-## CVE-2026-90661 (risk: 70)
+## CVE-2026-160243 (risk: 85)
 1 related updates.
 
-- [CVE-2026-90661](https://nvd.nist.gov/vuln/detail/CVE-2026-90661)
+- [CVE-2026-160243](https://nvd.nist.gov/vuln/detail/CVE-2026-160243)
 
-## CVE-2026-90662 (risk: 70)
+## CVE-2026-160134 (risk: 70)
 1 related updates.
 
-- [CVE-2026-90662](https://nvd.nist.gov/vuln/detail/CVE-2026-90662)
+- [CVE-2026-160134](https://nvd.nist.gov/vuln/detail/CVE-2026-160134)
 
-## CVE-2026-159731 (risk: 70)
+## CVE-2026-160135 (risk: 70)
 1 related updates.
 
-- [CVE-2026-159731](https://nvd.nist.gov/vuln/detail/CVE-2026-159731)
+- [CVE-2026-160135](https://nvd.nist.gov/vuln/detail/CVE-2026-160135)
 
-## CVE-2026-159685 (risk: 70)
+## CVE-2026-160136 (risk: 70)
 1 related updates.
 
-- [CVE-2026-159685](https://nvd.nist.gov/vuln/detail/CVE-2026-159685)
+- [CVE-2026-160136](https://nvd.nist.gov/vuln/detail/CVE-2026-160136)
 
-## CVE-2026-159737 (risk: 70)
+## CVE-2026-160137 (risk: 70)
 1 related updates.
 
-- [CVE-2026-159737](https://nvd.nist.gov/vuln/detail/CVE-2026-159737)
+- [CVE-2026-160137](https://nvd.nist.gov/vuln/detail/CVE-2026-160137)
 
-## CVE-2026-158751 (risk: 70)
+## CVE-2026-160141 (risk: 70)
 1 related updates.
 
-- [CVE-2026-158751](https://nvd.nist.gov/vuln/detail/CVE-2026-158751)
+- [CVE-2026-160141](https://nvd.nist.gov/vuln/detail/CVE-2026-160141)
 
-## CVE-2026-159303 (risk: 70)
+## CVE-2026-160142 (risk: 70)
 1 related updates.
 
-- [CVE-2026-159303](https://nvd.nist.gov/vuln/detail/CVE-2026-159303)
+- [CVE-2026-160142](https://nvd.nist.gov/vuln/detail/CVE-2026-160142)
 
-## CVE-2026-160075 (risk: 70)
+## CVE-2026-160143 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160075](https://nvd.nist.gov/vuln/detail/CVE-2026-160075)
+- [CVE-2026-160143](https://nvd.nist.gov/vuln/detail/CVE-2026-160143)
 
-## CVE-2026-160076 (risk: 70)
+## CVE-2026-160144 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160076](https://nvd.nist.gov/vuln/detail/CVE-2026-160076)
+- [CVE-2026-160144](https://nvd.nist.gov/vuln/detail/CVE-2026-160144)
 
-## CVE-2026-160077 (risk: 70)
+## CVE-2026-160145 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160077](https://nvd.nist.gov/vuln/detail/CVE-2026-160077)
+- [CVE-2026-160145](https://nvd.nist.gov/vuln/detail/CVE-2026-160145)
 
-## CVE-2026-160078 (risk: 70)
+## CVE-2026-160146 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160078](https://nvd.nist.gov/vuln/detail/CVE-2026-160078)
+- [CVE-2026-160146](https://nvd.nist.gov/vuln/detail/CVE-2026-160146)
 
-## CVE-2026-160079 (risk: 70)
+## CVE-2026-160147 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160079](https://nvd.nist.gov/vuln/detail/CVE-2026-160079)
+- [CVE-2026-160147](https://nvd.nist.gov/vuln/detail/CVE-2026-160147)
 
-## CVE-2026-159082 (risk: 60)
+## CVE-2026-160148 (risk: 70)
 1 related updates.
 
-- [CVE-2026-159082](https://nvd.nist.gov/vuln/detail/CVE-2026-159082)
+- [CVE-2026-160148](https://nvd.nist.gov/vuln/detail/CVE-2026-160148)
 
-## CVE-2026-160090 (risk: 60)
+## CVE-2026-160149 (risk: 70)
 1 related updates.
 
-- [CVE-2026-160090](https://nvd.nist.gov/vuln/detail/CVE-2026-160090)
+- [CVE-2026-160149](https://nvd.nist.gov/vuln/detail/CVE-2026-160149)

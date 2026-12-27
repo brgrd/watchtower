@@ -17341,5 +17341,95 @@
     "last_seen": "2026-12-27",
     "run_count": 1,
     "title": "CVE-2026-160090"
+  },
+  "cve:CVE-2026-160138": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160138"
+  },
+  "cve:CVE-2026-160243": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160243"
+  },
+  "cve:CVE-2026-160134": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160134"
+  },
+  "cve:CVE-2026-160135": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160135"
+  },
+  "cve:CVE-2026-160136": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160136"
+  },
+  "cve:CVE-2026-160137": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160137"
+  },
+  "cve:CVE-2026-160141": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160141"
+  },
+  "cve:CVE-2026-160142": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160142"
+  },
+  "cve:CVE-2026-160143": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160143"
+  },
+  "cve:CVE-2026-160144": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160144"
+  },
+  "cve:CVE-2026-160145": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160145"
+  },
+  "cve:CVE-2026-160146": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160146"
+  },
+  "cve:CVE-2026-160147": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160147"
+  },
+  "cve:CVE-2026-160148": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160148"
+  },
+  "cve:CVE-2026-160149": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "run_count": 1,
+    "title": "CVE-2026-160149"
   }
 }
