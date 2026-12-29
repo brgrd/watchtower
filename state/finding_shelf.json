@@ -17218,5 +17218,23 @@
     "last_seen": "2026-12-29",
     "run_count": 1,
     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+  },
+  "8a73166c6b23": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "run_count": 1,
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
+  },
+  "acda038e71ed": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "run_count": 1,
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
+  },
+  "9519c0e7be62": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "run_count": 1,
+    "title": "Hackers breached Citrix’s cloud service for managing work devices"
   }
 }
