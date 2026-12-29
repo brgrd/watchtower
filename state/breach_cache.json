@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T23:42:08.165800+00:00",
+  "fetched_at": "2026-12-29T00:58:16.104982+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -9678,6 +9678,24 @@
       "action": "rotate"
     },
     {
+      "id": "hibp:leakedcx-2026-12-27",
+      "name": "LeakedCx",
+      "title": "Leaked.cx",
+      "date": "2026-12-27",
+      "added": "2026-12-28",
+      "affected_count": 327296,
+      "data_classes": [
+        "Email addresses",
+        "Geographic locations",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#LeakedCx",
+      "summary": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, geographic locations, bcrypt password hashes and private messages between members. In a statement announcing the permanent closure of the forum, the site's owner acknowled",
+      "action": "rotate"
+    },
+    {
       "id": "hibp:ledger-2020-06-25",
       "name": "Ledger",
       "title": "Ledger",
@@ -11345,6 +11363,26 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#MortalOnline",
       "summary": "In June 2018, the massively multiplayer online role-playing game (MMORPG) Mortal Online suffered a data breach. A file containing 570k email addresses and cracked passwords was subsequently distributed online. A larger more complete file containing 607k email addresses with original unsalted MD5 password hashes along with names, usernames and physical addresses was later provided and the original ",
       "action": "rotate"
+    },
+    {
+      "id": "hibp:mr-2026-12-25",
+      "name": "MR",
+      "title": "Mouvement Réformateur",
+      "date": "2026-12-25",
+      "added": "2026-12-28",
+      "affected_count": 57678,
+      "data_classes": [
+        "Bank account numbers",
+        "Dates of birth",
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Political views"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#MR",
+      "summary": "On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach. A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current and former party members, elected officials, supporters, event attendees and online shop customers and exposed 58k unique email addresses along with names, phone",
+      "action": "monitor"
     },
     {
       "id": "hibp:movieforums-2022-11-24",
