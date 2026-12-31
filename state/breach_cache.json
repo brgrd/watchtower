@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T23:26:15.774905+00:00",
+  "fetched_at": "2026-12-31T01:37:38.571795+00:00",
   "source": "hibp",
   "breaches": [
     {
@@ -17763,6 +17763,31 @@
       "source_url": "https://haveibeenpwned.com/PwnedWebsites#uuu9",
       "summary": "In September 2016, data was allegedly obtained from the Chinese website known as uuu9.com and contained 7.5M accounts. Whilst there is evidence that the data is legitimate, due to the difficulty of emphatically verifying the Chinese breach it has been flagged as \"unverified\". The data in the breach contains email addresses and user names. Read more about Chinese data breaches in Have I Been Pwned.",
       "action": "rotate"
+    },
+    {
+      "id": "hibp:vail-2026-12-01",
+      "name": "Vail",
+      "title": "Vail Resorts",
+      "date": "2026-12-01",
+      "added": "2026-12-30",
+      "affected_count": 8945406,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Family members' names",
+        "Genders",
+        "Income levels",
+        "Job titles",
+        "Names",
+        "Partial credit card data",
+        "Phone numbers",
+        "Physical addresses",
+        "Purchases",
+        "Survey results"
+      ],
+      "source_url": "https://haveibeenpwned.com/PwnedWebsites#Vail",
+      "summary": "In December 2026, ski resort operator Vail Resorts confirmed a data breach. The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data. Some g",
+      "action": "monitor"
     },
     {
       "id": "hibp:vakinha-2020-06-22",

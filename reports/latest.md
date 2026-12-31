@@ -1,21 +1,36 @@
 ---
-generated_at: 2026-12-29T23:26:14.612144+00:00
+generated_at: 2026-12-31T01:37:37.580840+00:00
 model: llama-3.3-70b-versatile
 project: Watchtower
 ---
 # Watchtower — Infrastructure Security Briefing
 
-## Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages (risk: 90)
+## Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds (risk: 70)
 1 related updates.
 
-- [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+- [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
 
-## New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules (risk: 55)
+## CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach (risk: 70)
 1 related updates.
 
-- [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+- [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
-## Hackers breached Citrix’s cloud service for managing work devices (risk: 40)
+## Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls (risk: 70)
 1 related updates.
 
-- [Hackers breached Citrix’s cloud service for managing work devices](https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/)
+- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+
+## CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel (risk: 40)
+1 related updates.
+
+- [CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRT](https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/)
+
+## CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extens (risk: 40)
+1 related updates.
+
+- [CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Bus](https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/)
+
+## CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin (risk: 40)
+1 related updates.
+
+- [CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin](https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/)

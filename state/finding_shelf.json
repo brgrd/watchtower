@@ -65,15 +65,6 @@
     "last_affects": "application",
     "last_classification_confidence": 0.95
   },
-  "cve:CVE-2026-45659": {
-    "first_seen": "2026-05-26",
-    "last_seen": "2026-07-02",
-    "run_count": 2,
-    "title": "CVE-2026-45659: Microsoft SharePoint RCE Vuln",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-0257": {
     "first_seen": "2026-05-30",
     "last_seen": "2026-10-20",
@@ -81,15 +72,6 @@
     "title": "CVE-2026-0257: PAN-OS Auth Bypass",
     "last_problem_type": "rce",
     "last_affects": "network",
-    "last_classification_confidence": 0.95
-  },
-  "cve:CVE-2026-46242": {
-    "first_seen": "2026-05-31",
-    "last_seen": "2026-07-03",
-    "run_count": 2,
-    "title": "CVE-2026-46242: Linux Kernel Privilege Escalation",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "foundation",
     "last_classification_confidence": 0.95
   },
   "cve:CVE-2026-10591": {
@@ -268,285 +250,6 @@
     "last_problem_type": "credential_compromise",
     "last_affects": "user_data",
     "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-36912": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2026-36912: A NULL Pointer Dereference",
-    "last_problem_type": "dos",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-52186": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2026-52186: UTT nv518G SQL Injection",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "b9edc20723e5": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CISA Warns of Actively Exploited Microsoft SharePoint Vulnerability"
-  },
-  "be4022d01f94": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "New ChocoPoC RAT Targets Vulnerability Researchers via Fake PoC Exploit Repos"
-  },
-  "58b4a68f4dec": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Cisco Confirms In-the-Wild Exploitation of Unified CM Vulnerability"
-  },
-  "c70d2d499d04": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CISA: Microsoft SharePoint RCE flaw now actively exploited"
-  },
-  "decc32ba07da": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Cisco finally confirms attackers exploiting Unified CM flaw"
-  },
-  "aa4ad3e732d9": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "AI Agent Exploits Langflow RCE to Automate Database Ransomware Attack"
-  },
-  "f0f1831eabb1": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Opera rolls out Paste Protect feature to fight ClickFix attacks"
-  },
-  "6df30cdfaa94": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Alleged Scattered Spider hacker extradited to the United States"
-  },
-  "cc6a8a8f7f55": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Microsoft fixes bug that removed Copilot button in Outlook"
-  },
-  "6a6a995c7dd3": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Issue fields are now generally available"
-  },
-  "022ab6daf66d": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Medtronic notifies customers impacted by ShinyHunters data breach"
-  },
-  "8be273185999": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "FortiBleed Credential Theft Linked to INC and Lynx Ransomware Operations"
-  },
-  "230a53623ba9": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Trump Administration Lifts Restrictions on Anthropic’s Claude Models After Cybersecurity Alarm"
-  },
-  "08a89c85b8e2": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "‘BioShocking’ Attack Tricks AI Browsers Into Stealing Credentials"
-  },
-  "58f7300079b7": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "Secret scanning public monitoring for enterprises"
-  },
-  "cve:CVE-2026-10104": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2026-10104: Woocommerce RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12134": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2026-12134: JoomSport RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12472": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2026-12472: Kirki RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2025-58902": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2025-58902: Lighthouse RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2025-66076": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2025-66076: Woostify Sites Library Broken Access Control",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2025-69133": {
-    "first_seen": "2026-07-02",
-    "last_seen": "2026-07-02",
-    "run_count": 1,
-    "title": "CVE-2025-69133: Tourmaster Local File Inclusion",
-    "last_problem_type": "data_disclosure",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2026-26145": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-26145: Azure Synapse Elevation of Privilege",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-50721": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-50721: Libreswan Authentication Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-12413": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-12413: Libreswan IKEv2 Crash",
-    "last_problem_type": "dos",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-26355": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-26355"
-  },
-  "cve:CVE-2026-41123": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-41123"
-  },
-  "cve:CVE-2026-41124": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-41124"
-  },
-  "cve:CVE-2026-44268": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-44268"
-  },
-  "cve:CVE-2026-44269": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-44269"
-  },
-  "cve:CVE-2026-46467": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46467"
-  },
-  "cve:CVE-2026-46468": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46468"
-  },
-  "cve:CVE-2026-46730": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46730"
-  },
-  "cve:CVE-2026-54483": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-54483"
-  },
-  "cve:CVE-2026-56085": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-56085"
-  },
-  "cve:CVE-2026-46463": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46463"
-  },
-  "cve:CVE-2026-46464": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46464"
-  },
-  "cve:CVE-2026-46465": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46465"
-  },
-  "cve:CVE-2026-46466": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-46466"
-  },
-  "cve:CVE-2026-49813": {
-    "first_seen": "2026-07-03",
-    "last_seen": "2026-07-03",
-    "run_count": 1,
-    "title": "CVE-2026-49813"
   },
   "cve:CVE-2026-14617": {
     "first_seen": "2026-07-04",
@@ -10483,8 +10186,8 @@
   },
   "190f04484b6b": {
     "first_seen": "2026-09-04",
-    "last_seen": "2026-09-10",
-    "run_count": 2,
+    "last_seen": "2026-12-31",
+    "run_count": 3,
     "title": "Critical Citrix NetScaler auth bypass now leveraged in attacks"
   },
   "cve:CVE-2026-85781": {
@@ -17236,5 +16939,35 @@
     "last_seen": "2026-12-29",
     "run_count": 1,
     "title": "Hackers breached Citrix’s cloud service for managing work devices"
+  },
+  "1ebbee424077": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
+  },
+  "8d95c6e91aab": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls"
+  },
+  "cve:CVE-2026-151871": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRT"
+  },
+  "cve:CVE-2026-156608": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Bus"
+  },
+  "cve:CVE-2026-156607": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin"
   }
 }
