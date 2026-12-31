@@ -16624,8 +16624,8 @@
   },
   "386cbab38b13": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "run_count": 1,
+    "last_seen": "2026-12-31",
+    "run_count": 2,
     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
   },
   "a48d816d8e57": {
@@ -16969,5 +16969,17 @@
     "last_seen": "2026-12-31",
     "run_count": 1,
     "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin"
+  },
+  "3210d0fc4e39": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+  },
+  "8f49b1d35d57": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "run_count": 1,
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
   }
 }
