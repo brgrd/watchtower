@@ -251,87 +251,6 @@
     "last_affects": "user_data",
     "last_classification_confidence": 0.9
   },
-  "cve:CVE-2026-14617": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-14617: NousResearch hermes-agent RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2025-71345": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2025-71345: picklescan RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-58523": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-58523: Microsoft Edge for Android Improper Access Control",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2025-71343": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2025-71343: picklescan RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-54424": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-54424: Unity Parsec Vulnerability",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "service",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-12196": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-12196: HestiaCP RCE",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2026-14624": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-14624: omec-project amf RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14623": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-14623: omec-project amf Privilege Escalation",
-    "last_problem_type": "privilege_escalation",
-    "last_affects": "application",
-    "last_classification_confidence": 0.8
-  },
-  "cve:CVE-2026-12195": {
-    "first_seen": "2026-07-04",
-    "last_seen": "2026-07-04",
-    "run_count": 1,
-    "title": "CVE-2026-12195: myVesta RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-14654": {
     "first_seen": "2026-07-05",
     "last_seen": "2026-07-05",
@@ -16981,5 +16900,95 @@
     "last_seen": "2026-12-31",
     "run_count": 1,
     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+  },
+  "cve:CVE-2026-148696": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-148696"
+  },
+  "cve:CVE-2026-162953": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162953"
+  },
+  "cve:CVE-2026-162954": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162954"
+  },
+  "cve:CVE-2026-162955": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162955"
+  },
+  "cve:CVE-2026-162956": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162956"
+  },
+  "cve:CVE-2026-162958": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162958"
+  },
+  "cve:CVE-2026-162959": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162959"
+  },
+  "cve:CVE-2026-162960": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-162960"
+  },
+  "cve:CVE-2026-163740": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-163740"
+  },
+  "cve:CVE-2026-158615": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-158615"
+  },
+  "cve:CVE-2027-26669": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2027-26669"
+  },
+  "cve:CVE-2026-149358": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-149358"
+  },
+  "cve:CVE-2026-148694": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-148694"
+  },
+  "cve:CVE-2026-148695": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-148695"
+  },
+  "cve:CVE-2026-163899": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "run_count": 1,
+    "title": "CVE-2026-163899"
   }
 }

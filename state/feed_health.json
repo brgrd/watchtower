@@ -1,147 +1,147 @@
 {
   "cisa_alerts": {
-    "consecutive_ok": 4,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 193,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.506247+00:00",
-    "last_fail": "2026-12-27T23:41:48.718924+00:00"
+    "last_fail": "2027-01-01T22:06:44.491734+00:00"
   },
   "cisa_kev": {
-    "consecutive_ok": 4,
+    "consecutive_ok": 5,
     "consecutive_fail": 0,
-    "total_ok": 339,
-    "total_calls": 732,
-    "last_ok": "2026-12-31T23:25:35.300675+00:00",
+    "total_ok": 340,
+    "total_calls": 733,
+    "last_ok": "2027-01-01T22:06:44.564223+00:00",
     "last_fail": "2026-12-27T23:41:48.266551+00:00"
   },
   "bleepingcomputer": {
-    "consecutive_ok": 28,
+    "consecutive_ok": 29,
     "consecutive_fail": 0,
-    "total_ok": 629,
-    "total_calls": 732,
-    "last_ok": "2026-12-31T23:25:34.375657+00:00",
+    "total_ok": 630,
+    "total_calls": 733,
+    "last_ok": "2027-01-01T22:06:43.585447+00:00",
     "last_fail": "2026-11-28T10:11:28.084415+00:00"
   },
   "krebs": {
     "consecutive_ok": 0,
-    "consecutive_fail": 1,
+    "consecutive_fail": 2,
     "total_ok": 78,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T01:37:09.410684+00:00",
-    "last_fail": "2026-12-31T23:25:34.242563+00:00"
+    "last_fail": "2027-01-01T22:06:43.860404+00:00"
   },
   "thehackernews": {
-    "consecutive_ok": 4,
+    "consecutive_ok": 5,
     "consecutive_fail": 0,
-    "total_ok": 590,
-    "total_calls": 732,
-    "last_ok": "2026-12-31T23:25:34.653335+00:00",
+    "total_ok": 591,
+    "total_calls": 733,
+    "last_ok": "2027-01-01T22:06:44.038871+00:00",
     "last_fail": "2026-12-27T23:41:47.154602+00:00"
   },
   "gh_security_blog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 1,
+    "consecutive_fail": 2,
     "total_ok": 43,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T01:37:09.581292+00:00",
-    "last_fail": "2026-12-31T23:25:35.215671+00:00"
+    "last_fail": "2027-01-01T22:06:44.249287+00:00"
   },
   "github_changelog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 5,
+    "consecutive_fail": 6,
     "total_ok": 367,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-27T00:33:48.204756+00:00",
-    "last_fail": "2026-12-31T23:25:35.599299+00:00"
+    "last_fail": "2027-01-01T22:06:44.590458+00:00"
   },
   "ncsc_uk": {
     "consecutive_ok": 0,
-    "consecutive_fail": 57,
+    "consecutive_fail": 58,
     "total_ok": 1,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-11-04T01:13:06.553287+00:00",
-    "last_fail": "2026-12-31T23:25:34.868662+00:00"
+    "last_fail": "2027-01-01T22:06:44.353058+00:00"
   },
   "cloudflare_blog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 8,
+    "consecutive_fail": 9,
     "total_ok": 254,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-24T01:20:12.699513+00:00",
-    "last_fail": "2026-12-31T23:25:35.256040+00:00"
+    "last_fail": "2027-01-01T22:06:44.550343+00:00"
   },
   "snyk_blog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 1,
+    "consecutive_fail": 2,
     "total_ok": 43,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T01:37:10.274746+00:00",
-    "last_fail": "2026-12-31T23:25:35.568615+00:00"
+    "last_fail": "2027-01-01T22:06:44.706456+00:00"
   },
   "bsi_germany": {
-    "consecutive_ok": 4,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 442,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.903187+00:00",
-    "last_fail": "2026-12-27T23:41:48.844497+00:00"
+    "last_fail": "2027-01-01T22:06:45.102746+00:00"
   },
   "gcp_security": {
     "consecutive_ok": 0,
-    "consecutive_fail": 8,
+    "consecutive_fail": 9,
     "total_ok": 76,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-24T01:20:13.274857+00:00",
-    "last_fail": "2026-12-31T23:25:35.947872+00:00"
+    "last_fail": "2027-01-01T22:06:44.892878+00:00"
   },
   "cyberscoop": {
-    "consecutive_ok": 4,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 401,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.667371+00:00",
-    "last_fail": "2026-12-27T23:41:48.819506+00:00"
+    "last_fail": "2027-01-01T22:06:44.780328+00:00"
   },
   "securityweek": {
-    "consecutive_ok": 4,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 568,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.605143+00:00",
-    "last_fail": "2026-12-27T23:41:48.458323+00:00"
+    "last_fail": "2027-01-01T22:06:44.662388+00:00"
   },
   "darkreading": {
-    "consecutive_ok": 12,
+    "consecutive_ok": 13,
     "consecutive_fail": 0,
-    "total_ok": 494,
-    "total_calls": 732,
-    "last_ok": "2026-12-31T23:25:35.973984+00:00",
+    "total_ok": 495,
+    "total_calls": 733,
+    "last_ok": "2027-01-01T22:06:45.120006+00:00",
     "last_fail": "2026-12-20T23:21:41.305668+00:00"
   },
   "therecord": {
-    "consecutive_ok": 4,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 352,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.950495+00:00",
-    "last_fail": "2026-12-27T23:41:49.002446+00:00"
+    "last_fail": "2027-01-01T22:06:44.974261+00:00"
   },
   "talos_blog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 17,
+    "consecutive_fail": 18,
     "total_ok": 124,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-18T01:23:39.869433+00:00",
-    "last_fail": "2026-12-31T23:25:35.862569+00:00"
+    "last_fail": "2027-01-01T22:06:44.971704+00:00"
   },
   "unit42": {
-    "consecutive_ok": 2,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 185,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:35.997820+00:00",
-    "last_fail": "2026-12-29T23:25:49.368568+00:00"
+    "last_fail": "2027-01-01T22:06:45.020549+00:00"
   },
   "portswigger_daily": {
     "consecutive_ok": 0,
@@ -152,12 +152,12 @@
     "last_fail": "2026-05-08T19:11:04.347932+00:00"
   },
   "ms_security_blog": {
-    "consecutive_ok": 2,
-    "consecutive_fail": 0,
+    "consecutive_ok": 0,
+    "consecutive_fail": 1,
     "total_ok": 226,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-31T23:25:36.285624+00:00",
-    "last_fail": "2026-12-29T23:25:49.484275+00:00"
+    "last_fail": "2027-01-01T22:06:45.225068+00:00"
   },
   "malwarebytes_blog": {
     "consecutive_ok": 1,
@@ -169,18 +169,18 @@
   },
   "aws_security_blog": {
     "consecutive_ok": 0,
-    "consecutive_fail": 9,
+    "consecutive_fail": 10,
     "total_ok": 221,
-    "total_calls": 732,
+    "total_calls": 733,
     "last_ok": "2026-12-23T00:20:23.664162+00:00",
-    "last_fail": "2026-12-31T23:25:36.332659+00:00"
+    "last_fail": "2027-01-01T22:06:45.429339+00:00"
   },
   "nvd": {
-    "consecutive_ok": 13,
+    "consecutive_ok": 14,
     "consecutive_fail": 0,
-    "total_ok": 687,
-    "total_calls": 730,
-    "last_ok": "2026-12-31T23:26:01.492098+00:00",
+    "total_ok": 688,
+    "total_calls": 731,
+    "last_ok": "2027-01-01T22:07:25.750136+00:00",
     "last_fail": "2026-12-20T01:47:58.905116+00:00"
   },
   "acsc_australia": {
@@ -193,42 +193,42 @@
   },
   "projectdiscovery": {
     "consecutive_ok": 0,
-    "consecutive_fail": 49,
+    "consecutive_fail": 50,
     "total_ok": 22,
-    "total_calls": 620,
+    "total_calls": 621,
     "last_ok": "2026-11-10T22:17:28.100423+00:00",
-    "last_fail": "2026-12-31T23:25:36.450387+00:00"
+    "last_fail": "2027-01-01T22:06:45.442028+00:00"
   },
   "aws_security_bulletins": {
     "consecutive_ok": 0,
-    "consecutive_fail": 1,
+    "consecutive_fail": 2,
     "total_ok": 160,
-    "total_calls": 620,
+    "total_calls": 621,
     "last_ok": "2026-12-31T01:37:11.310468+00:00",
-    "last_fail": "2026-12-31T23:25:36.568987+00:00"
+    "last_fail": "2027-01-01T22:06:45.622728+00:00"
   },
   "trail_of_bits": {
     "consecutive_ok": 0,
-    "consecutive_fail": 8,
+    "consecutive_fail": 9,
     "total_ok": 45,
-    "total_calls": 620,
+    "total_calls": 621,
     "last_ok": "2026-12-24T01:20:14.308289+00:00",
-    "last_fail": "2026-12-31T23:25:36.836523+00:00"
+    "last_fail": "2027-01-01T22:06:45.732039+00:00"
   },
   "msrc_update_guide": {
     "consecutive_ok": 0,
-    "consecutive_fail": 1,
+    "consecutive_fail": 2,
     "total_ok": 341,
-    "total_calls": 620,
+    "total_calls": 621,
     "last_ok": "2026-12-31T01:37:12.470431+00:00",
-    "last_fail": "2026-12-31T23:25:38.055469+00:00"
+    "last_fail": "2027-01-01T22:06:46.828456+00:00"
   },
   "project_zero": {
     "consecutive_ok": 0,
-    "consecutive_fail": 16,
+    "consecutive_fail": 17,
     "total_ok": 6,
-    "total_calls": 620,
+    "total_calls": 621,
     "last_ok": "2026-12-18T23:33:46.324851+00:00",
-    "last_fail": "2026-12-31T23:25:36.458211+00:00"
+    "last_fail": "2027-01-01T22:06:45.819535+00:00"
   }
 }
