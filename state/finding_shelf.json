@@ -251,78 +251,6 @@
     "last_affects": "user_data",
     "last_classification_confidence": 0.9
   },
-  "cve:CVE-2026-14654": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14654: SourceCodester Cart RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14653": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14653: SourceCodester Cart Vulnerability",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14652": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14652: SourceCodester Cart Script RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14732": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14732: SourceCodester Class and Exam Time RCE",
-    "last_problem_type": "rce",
-    "last_affects": "application",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14730": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14730: itsourcecode Hospital Management System 1 Auth Bypass",
-    "last_problem_type": "auth_bypass",
-    "last_affects": "application",
-    "last_classification_confidence": 0.85
-  },
-  "cve:CVE-2026-14742": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14742: langchain-ai langgraph RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14743": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14743: code-projects Real State Services RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
-  "cve:CVE-2026-14744": {
-    "first_seen": "2026-07-05",
-    "last_seen": "2026-07-05",
-    "run_count": 1,
-    "title": "CVE-2026-14744: code-projects Real State Services RCE",
-    "last_problem_type": "rce",
-    "last_affects": "framework",
-    "last_classification_confidence": 0.9
-  },
   "cve:CVE-2026-59519": {
     "first_seen": "2026-07-06",
     "last_seen": "2026-07-06",
@@ -16990,5 +16918,11 @@
     "last_seen": "2027-01-01",
     "run_count": 1,
     "title": "CVE-2026-163899"
+  },
+  "778088ed57dc": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "run_count": 1,
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
   }
 }
